@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UFUQ STEEL</title>
+<meta name="description" content="UFUQ STEEL — steel structures, fabrication, coating and erection in Jeddah, Saudi Arabia. Expertise since 2004.">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;800&display=swap">
+<style>
+/* VOICE: confident, engineered, plain-spoken — a fabricator that ships on time.
+   IDEA: a shop drawing in daylight — faint blueprint grid, steel dimension lines, a title-block footer.
+   PICTURE: the company's own logo with a brushed-steel shine, beside real photos from the workshop.
+   COLOUR and TYPE: from the logo — navy, royal blue and brushed steel greys on light grounds; Barlow Condensed + Inter, Cairo for Arabic.
+   LAYOUT: light hero, alternating white and steel-grey bands, one navy safety band, contact always one tap away. */
+:root{color-scheme:light;
+  --navy:#012555;--navy-2:#0A3473;--blue:#1D4E9E;--blue-l:#3B6FC4;--sky:#E9EFF8;
+  --steel-d:#4E4F52;--steel:#6B6C6F;--steel-m:#929396;--steel-l:#C9CBCE;
+  --bg:#FFFFFF;--paper:#F4F6F9;--steelbg:#ECEEF1;--card:#FFFFFF;
+  --ink:#0F1B33;--muted:#545D6B;--edge:#DCE0E6;--link:#1D4E9E;
+  --brushed:linear-gradient(100deg,#55575B 0%,#A9ABAF 38%,#E1E3E6 50%,#9A9CA0 62%,#5E6064 100%);
+  --head:'Barlow Condensed',Arial Narrow,sans-serif;--body:Inter,system-ui,sans-serif}
+[dir=rtl]{--head:Cairo,Tahoma,sans-serif;--body:Cairo,Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--link)}
+h1,h2,h3{font-family:var(--head);line-height:1.05;margin:0;text-wrap:balance;color:var(--navy)}
+h2{font-size:clamp(32px,4vw,46px);font-weight:800}
+h3{font-size:24px;font-weight:700}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.3}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.paper{background:var(--paper)}.steel{background:var(--steelbg)}
+.lead{font-size:17px;color:var(--muted);max-width:62ch}
+.kicker{font-size:14px;font-weight:600;color:var(--blue);margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.kicker::before{content:"";width:34px;height:4px;border-radius:2px;background:var(--brushed)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font:600 16px var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(1,37,85,.18)}
+.btn-main{background:var(--navy);color:#fff!important}.btn-main:hover{background:var(--blue)}
+.btn-main::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn-main:hover::after{transform:translateX(120%)}
+.btn-ghost{border-color:var(--steel-l);color:var(--navy)!important;background:#fff}.btn-ghost:hover{border-color:var(--navy)}
+.btn-blue{background:var(--blue);color:#fff!important}.btn-blue:hover{background:var(--navy)}
+:focus-visible{outline:3px solid var(--blue-l);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 8px 24px rgba(15,27,51,.08)}
+.bar{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto;flex-wrap:wrap}
+.brand{display:block;margin-inline-end:auto;line-height:0}
+.brand img{height:64px;width:auto;transition:height .3s}
+header.scrolled .brand img{height:52px}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;position:relative;color:var(--steel-d)!important;text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:6px;white-space:nowrap}
+nav a::after{content:"";position:absolute;inset-inline:12px;bottom:4px;height:2px;background:var(--blue);transform:scaleX(0);transition:transform .25s}
+nav a:hover{color:var(--navy)!important}nav a:hover::after{transform:scaleX(1)}
+.tools{display:flex;gap:8px;align-items:center;flex:none}
+.lang{min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--steel-l);background:#fff;color:var(--navy);font:600 15px Cairo,Inter,sans-serif;cursor:pointer}
+.lang:hover{border-color:var(--navy)}
+@media(max-width:900px){.bar{gap:6px 10px}.brand img{height:46px}nav{order:3;width:100%;margin:0 -12px}.tools .btn span{display:none}.tools .btn{padding:0 14px}}
+
+/* hero */
+.hero{background-color:#F5F7FA;background-image:radial-gradient(ellipse at 85% 10%,rgba(29,78,158,.10),transparent 55%),linear-gradient(rgba(29,78,158,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(29,78,158,.06) 1px,transparent 1px);background-size:auto,32px 32px,32px 32px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.brandblock{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:26px;width:min(340px,82%)}
+.shine{position:relative;display:block;line-height:0;width:100%}
+.tagline{display:flex;align-items:center;gap:12px;width:100%;font:600 14px/1.3 var(--body);color:var(--navy);text-align:center;white-space:nowrap}
+.tagline::before,.tagline::after{content:"";flex:1;height:2px;background:var(--brushed)}
+.shine::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.9) 50%,transparent 60%);background-size:300% 100%;background-position:120% 0;-webkit-mask:url(img/logo-main.png) center/100% 100% no-repeat;mask:url(img/logo-main.png) center/100% 100% no-repeat;animation:shine 6s ease-in-out 1.4s infinite}
+@keyframes shine{0%{background-position:120% 0}35%,100%{background-position:-20% 0}}
+.hero h1{font-size:clamp(38px,5vw,62px);font-weight:800;margin:6px 0 18px}
+.hero .lead{font-size:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:36px;background:var(--edge);border:1px solid var(--edge);border-radius:8px;overflow:hidden}
+.facts div{background:#fff;padding:16px 18px}
+.facts b{display:block;font:800 26px/1.1 var(--head);color:var(--navy)}
+.facts span{font-size:14px;color:var(--muted)}
+.shot{position:relative;margin:0;padding:26px 26px 0 0}
+[dir=rtl] .shot{padding:26px 0 0 26px}
+.shot img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;box-shadow:0 30px 60px rgba(15,27,51,.22)}
+.dim{position:absolute;color:var(--steel);font:600 13px var(--body);display:flex;align-items:center;gap:8px}
+.dim.top{top:0;left:0;right:26px;justify-content:center}
+.dim.side{top:26px;bottom:0;right:0;width:20px;writing-mode:vertical-rl;justify-content:center}
+[dir=rtl] .dim.top{left:26px;right:0}[dir=rtl] .dim.side{right:auto;left:0}
+.dim::before,.dim::after{content:"";flex:1;height:1px;background:var(--steel-m)}
+.dim.side::before,.dim.side::after{width:1px;height:auto}
+.shot figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
+.hero .wrap>*>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>div>*:nth-child(2){animation-delay:.08s}.hero .wrap>div>*:nth-child(3){animation-delay:.16s}.hero .wrap>div>*:nth-child(4){animation-delay:.24s}.hero .wrap>div>*:nth-child(5){animation-delay:.32s}.hero .wrap>div>*:nth-child(6){animation-delay:.4s}
+.hero .shot{animation:rise 1s .2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* reference strip + ticker */
+.ref{background:var(--sky);padding:22px max(5vw,16px);border-block:1px solid #D6E0EF}
+.ref .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;justify-content:space-between}
+.ref strong{font:700 22px var(--head);color:var(--navy)}
+.ref ul{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:0;padding:0;color:var(--muted);font-size:15px}
+.ref li{display:flex;gap:8px;align-items:center}.ref li::before{content:"";width:8px;height:8px;background:var(--blue);transform:rotate(45deg)}
+.ticker{background:var(--navy);color:#fff;overflow:hidden;direction:ltr;padding:14px 0}
+.track{display:flex;width:max-content;animation:tick 40s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.track span{display:flex;align-items:center;gap:22px;padding-inline-end:22px;font:700 20px 'Barlow Condensed',Cairo,sans-serif;white-space:nowrap}
+.track span::after{content:"";width:9px;height:9px;background:var(--brushed);transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* about */
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.split .lead{margin-top:16px}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;border-inline-start:3px solid var(--steel-l)}
+.steps li{padding:4px 0 22px 22px;position:relative}
+[dir=rtl] .steps li{padding:4px 22px 22px 0}
+.steps li::before{content:"";position:absolute;inset-inline-start:-9px;top:10px;width:15px;height:15px;background:var(--navy);border:3px solid var(--paper);border-radius:50%}
+.steps b{font:800 24px var(--head);color:var(--blue)}
+.steps p{color:var(--muted);font-size:15px}
+
+/* services */
+.head{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-end;justify-content:space-between;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{position:relative;background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:26px 24px;display:flex;flex-direction:column;gap:14px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,27,51,.10);border-color:#C3CFE2}
+.card .ic{width:52px;height:52px;border-radius:10px;background:linear-gradient(140deg,var(--navy),var(--blue));display:grid;place-items:center;transition:transform .4s}
+.card:hover .ic{transform:rotate(-6deg) scale(1.06)}
+.card .ic svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--muted);font-size:15px}
+.card li{display:flex;gap:10px;align-items:baseline}.card li::before{content:"";flex:none;width:6px;height:6px;background:var(--steel-m);transform:translateY(-2px)}
+
+/* products */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tile{display:flex;gap:12px;align-items:center;width:100%;min-height:56px;text-align:start;cursor:pointer;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:8px;padding:14px 16px;font:500 15px/1.4 var(--body);transition:border-color .2s,transform .2s,box-shadow .2s}
+.tile .go{margin-inline-start:auto;width:20px;height:20px;stroke:var(--steel-m);stroke-width:1.8;transition:stroke .2s,transform .2s}
+.tile:hover .go{stroke:var(--blue);transform:scale(1.12)}
+.tile:hover{box-shadow:0 10px 22px rgba(15,27,51,.08)}
+.tile:hover{border-color:var(--blue);transform:translateY(-2px)}
+.tile svg{width:22px;height:22px;flex:none;stroke:var(--blue);fill:none;stroke-width:2}
+
+/* projects */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:8px;background:#D9DCE1}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(1,37,85,.85));font-size:14px;font-weight:500;color:#fff}
+.gallery .w2{grid-column:span 2}.gallery .h2{grid-row:span 2}
+
+/* industries + why */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px)}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid}
+.list li{padding:16px 0;border-bottom:1px solid var(--edge);font:700 22px var(--head);color:var(--navy);display:flex;gap:14px;align-items:center}
+.list li::before{content:"";width:10px;height:10px;background:var(--blue);flex:none}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.why div{background:var(--paper);border-radius:8px;padding:16px 18px;font-weight:600;display:flex;gap:12px;align-items:center}
+.why svg{width:22px;height:22px;flex:none;stroke:var(--blue);fill:none;stroke-width:2.2}
+
+/* hse */
+.hse{background:var(--navy);color:#fff;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:32px 32px}
+.hse h2{color:#fff}.hse .kicker{color:#C9CBCE}
+.hse .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hse ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hse li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:18px;font-size:15px;display:flex;gap:14px;align-items:center;transition:background .3s,transform .3s}
+.hse li:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+.hi{flex:none;width:52px;height:52px;border-radius:12px;background:linear-gradient(140deg,#E6E8EB,#9EA1A6);display:grid;place-items:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.hi svg{width:28px;height:28px;stroke:var(--navy);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hse .lead{color:#C8D3E6}
+
+/* registration */
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--edge);border-radius:10px;overflow:hidden}
+th,td{text-align:start;padding:14px 18px;border-bottom:1px solid var(--edge);font-size:15px}
+th{color:var(--muted);font-weight:500;width:42%}td{font-weight:600;font-variant-numeric:tabular-nums}
+.ok{color:#1E7A46}
+.verify{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+.phone{display:block;font:800 clamp(34px,4.6vw,52px)/1.1 'Barlow Condensed',sans-serif;color:var(--navy)!important;text-decoration:none;margin:22px 0 6px;direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .phone{text-align:right}
+.info{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px;color:var(--muted)}
+.info li{display:flex;gap:12px;align-items:flex-start}.info svg{width:22px;height:22px;flex:none;stroke:var(--blue);fill:none;stroke-width:2;margin-top:2px}
+form{background:#fff;border:1px solid var(--edge);border-radius:12px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;box-shadow:0 20px 40px rgba(15,27,51,.06)}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600;color:var(--steel-d)}
+input,select,textarea{width:100%;font:16px var(--body);color:var(--ink);background:#F7F8FA;border:1px solid #CDD2D9;border-radius:6px;padding:12px 14px;min-height:48px;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(29,78,158,.18);background:#fff}
+.sendrow{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
+#status{grid-column:1/-1;font-size:14px;color:var(--blue);min-height:1.4em}
+
+/* footer: drawing title block */
+footer{background:var(--steelbg);color:var(--muted);padding:36px max(5vw,16px) 28px;border-top:1px solid var(--edge)}
+.tb{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;border:1px solid var(--steel-l);background:#fff;border-radius:6px}
+.tb div{padding:14px 16px;border-inline-end:1px solid var(--steel-l);font-size:14px}.tb div:last-child{border:0}
+.tb small{display:block;font-size:13px;color:var(--steel)}
+.tb b{color:var(--navy);font-weight:600}
+.flogo{height:56px;width:auto;margin-bottom:8px}
+.wa{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1F9D55;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);animation:pulse 2.8s ease-out 3s infinite}
+.wa svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,157,85,.5),0 10px 24px rgba(0,0,0,.25)}70%{box-shadow:0 0 0 16px rgba(31,157,85,0),0 10px 24px rgba(0,0,0,.25)}100%{box-shadow:0 0 0 0 rgba(31,157,85,0),0 10px 24px rgba(0,0,0,.25)}}
+
+/* product photo popup */
+dialog#pd{padding:0;border:0;border-radius:14px;width:min(940px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;box-shadow:0 40px 80px rgba(1,37,85,.35);color:var(--ink);background:#fff}
+dialog#pd::backdrop{background:rgba(1,22,52,.62);backdrop-filter:blur(4px)}
+dialog#pd[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(22px) scale(.97)}}
+.pd-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.pd-media{position:relative;min-height:400px;background:linear-gradient(140deg,#EEF0F2,#A9ACB1)}
+.pd-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
+.pd-media.has img{opacity:1}.pd-media.has .pd-ph{opacity:0}
+.pd-ph{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;text-align:center;padding:28px;color:var(--navy);font:700 24px/1.2 var(--head);transition:opacity .3s}
+.pd-ph svg{width:96px;height:96px;stroke:var(--navy);fill:none;stroke-width:1.3;opacity:.7}
+.pd-body{padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;gap:14px}
+.pd-body h3{font-size:clamp(26px,3vw,34px)}
+.pd-nav{margin-top:auto;display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--edge);color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.pd-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--edge);background:#fff;color:var(--navy);cursor:pointer;display:grid;place-items:center}
+.pd-nav button:hover{border-color:var(--navy)}
+.pd-nav svg,.pd-x svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+[dir=rtl] .pd-nav svg{transform:scaleX(-1)}
+.pd-x{position:absolute;top:12px;inset-inline-end:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:var(--navy);cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.16);z-index:2}
+@media(max-width:700px){.pd-grid{grid-template-columns:minmax(0,1fr)}.pd-media{min-height:250px}}
+
+/* scroll reveal (added by script) */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero .wrap,.split,.two,.hse .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.split img{aspect-ratio:16/10}.tb{grid-template-columns:1fr 1fr}.tb div:nth-child(2){border-inline-end:0}.tb div:nth-child(-n+2){border-bottom:1px solid var(--steel-l)}}
+@media(max-width:600px){.cards,.hse ul,.why{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.gallery{grid-auto-rows:170px}.hero h1{font-size:38px}th,td{padding:12px}th{width:46%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.track{flex-wrap:wrap;width:auto;justify-content:center}.track span:nth-child(n+9){display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="UFUQ STEEL home"><img src="img/logo-main.png" width="800" height="424" alt="UFUQ STEEL"></a>
+    <nav class="scroll" aria-label="Main">
+      <a href="#about" data-k="nAbout">About</a>
+      <a href="#services" data-k="nServices">Services</a>
+      <a href="#products" data-k="nProducts">Products</a>
+      <a href="#projects" data-k="nProjects">Our work</a>
+      <a href="#company" data-k="nCompany">Company data</a>
+      <a href="#contact" data-k="nContact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="lang" id="lang" type="button" aria-label="Switch language">عربي</button>
+      <a class="btn btn-main" href="tel:+966567760671"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span data-k="callNow">Call now</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="brandblock"><div class="shine"><img src="img/logo-main.png" width="800" height="424" alt="UFUQ STEEL"></div><p class="tagline" data-k="tagline">Precision in steel. Strength you can trust.</p></div>
+      <div class="kicker" data-k="heroKicker">Steel structures · Jeddah, Saudi Arabia</div>
+      <h1 data-k="heroTitle">We build with confidence. We craft quality from steel.</h1>
+      <p class="lead" data-k="heroLead">UFUQ STEEL designs, fabricates, coats and erects steel for warehouses, factories, hangars and commercial projects across the Kingdom — one integrated partner from design to delivery, with expertise going back to 2004.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#contact" data-k="ctaQuote">Request a quote</a>
+        <a class="btn btn-ghost" href="tel:+966567760671"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span dir="ltr">+966 56 776 0671</span></a>
+      </div>
+      <div class="facts">
+        <div><b data-k="f1a">Since 2004</b><span data-k="f1b">Metal fabrication expertise</span></div>
+        <div><b data-k="f2a">Design → Delivery</b><span data-k="f2b">Under one roof</span></div>
+        <div><b data-k="f3a">European specs</b><span data-k="f3b">Saudi HSE compliance</span></div>
+      </div>
+    </div>
+    <figure class="shot">
+      <div class="dim top" data-k="dimTop">Fabrication floor</div>
+      <div class="dim side" data-k="dimSide">Ready for delivery</div>
+      <img src="img/hero.jpg" width="756" height="788" alt="Fabricated steel cages loaded on a trailer inside the UFUQ STEEL workshop" data-ka="altHero">
+      <figcaption data-k="heroCap">Fabricated steel loaded for site delivery — from our own workshop.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="ref" aria-label="References">
+  <div class="wrap">
+    <strong data-k="refTitle">Trusted by major developers, including Talaat Moustafa Group (TMG)</strong>
+    <ul>
+      <li data-k="ref1">Saudi LLC · registration active</li>
+      <li data-k="ref2">Built to European specifications</li>
+      <li data-k="ref3">Modern equipment</li>
+    </ul>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="band paper" id="about">
+  <div class="wrap split">
+    <img src="img/poles.jpg" width="828" height="1125" alt="Tapered steel poles wrapped and ready for dispatch" loading="lazy" data-ka="altPoles">
+    <div>
+      <div class="kicker" data-k="aboutKicker">About us</div>
+      <h2 data-k="aboutTitle">An integrated steel partner, from drawing to erection</h2>
+      <p class="lead" data-k="aboutLead">UFUQ STEEL is a Saudi-registered LLC based in Jeddah, specializing in steel structures, metal fabrication and installation. Our expertise goes back to 2004, built on high quality and a firm commitment to complete metal solutions — delivered on time and on budget.</p>
+      <ol class="steps">
+        <li><b>2004</b><p data-k="s1">Founded in Egypt as a metal fabrication, sandblasting and powder-coating specialist, trusted by major developers including Talaat Moustafa Group (TMG).</p></li>
+        <li><b>2025</b><p data-k="s2">Registered in Jeddah on 20 October 2025 as a Saudi LLC focused on steel structures, fabrication and installation.</p></li>
+        <li><b data-k="s3a">Today</b><p data-k="s3">Steel structures, laser cutting, thermal and fire-protection coating, sandblasting and erection — all under one roof.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kicker" data-k="svcKicker">Scope of work</div><h2 data-k="svcTitle">Four services, one accountable team</h2></div>
+      <p class="lead" data-k="svcLead">Our mission: integrated steel solutions to the highest standards of quality and safety, on time and on budget.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21V10l9-6 9 6v11M3 21h18M8 21v-7h8v7M8 14l8 7M16 14l-8 7"/></svg></div>
+        <h3 data-k="c1">Steel Structures</h3>
+        <ul><li data-k="c1a">Design &amp; fabrication</li><li data-k="c1b">Warehouses</li><li data-k="c1c">Factories</li><li data-k="c1d">Hangars</li></ul>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l7-7M14 4l6 6-8 8-6-6zM17 3l4 4"/></svg></div>
+        <h3 data-k="c2">Fabrication Works</h3>
+        <ul><li data-k="c2a">Cutting &amp; forming</li><li data-k="c2b">Laser cutting</li><li data-k="c2c">Welding &amp; assembly</li><li data-k="c2d">Sandblasting</li></ul>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3 data-k="c3">Coating &amp; Protection</h3>
+        <ul><li data-k="c3a">Anti-rust coating</li><li data-k="c3b">Thermal coating</li><li data-k="c3c">Fire-protection coating</li><li data-k="c3d">Surface treatment</li></ul>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M6 21V5h12M6 5l6-2M18 5v6M15 11h6v3h-6zM3 21h18"/></svg></div>
+        <h3 data-k="c4">Erection &amp; Installation</h3>
+        <ul><li data-k="c4a">Steel erection</li><li data-k="c4b">Metal roofing</li><li data-k="c4c">Cladding works</li><li data-k="c4d">Maintenance &amp; extension</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="products">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kicker" data-k="prKicker">Products &amp; capabilities</div><h2 data-k="prTitle">What we fabricate and install</h2></div>
+    </div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</section>
+
+<section class="band steel" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kicker" data-k="pjKicker">Our work</div><h2 data-k="pjTitle">From our workshop floor</h2></div>
+      <p class="lead" data-k="pjLead">Real photos of fabricated components, finished sections and loads ready for delivery.</p>
+    </div>
+    <div class="gallery">
+      <figure class="w2 h2"><img src="img/workshop.jpg" alt="" loading="lazy"><figcaption data-k="g1">Finished frames ready for delivery</figcaption></figure>
+      <figure><img src="img/beams.jpg" alt="" loading="lazy"><figcaption data-k="g2">Built-up beams, primed</figcaption></figure>
+      <figure><img src="img/plates.jpg" alt="" loading="lazy"><figcaption data-k="g3">Connection plates &amp; members</figcaption></figure>
+      <figure class="w2"><img src="img/delivery.jpg" alt="" loading="lazy"><figcaption data-k="g4">Steel panels loaded for site</figcaption></figure>
+      <figure><img src="img/cages.jpg" alt="" loading="lazy"><figcaption data-k="g5">Reinforcement cages</figcaption></figure>
+      <figure><img src="img/curved.jpg" alt="" loading="lazy"><figcaption data-k="g6">Curved structural members</figcaption></figure>
+      <figure><img src="img/columns.jpg" alt="" loading="lazy"><figcaption data-k="g7">Box column sections</figcaption></figure>
+      <figure><img src="img/bollards.jpg" alt="" loading="lazy"><figcaption data-k="g8">Coated safety bollards</figcaption></figure>
+      <figure class="w2"><img src="img/panels.jpg" alt="" loading="lazy"><figcaption data-k="g9">Packed and palletised for dispatch</figcaption></figure>
+      <figure><img src="img/loaded.jpg" alt="" loading="lazy"><figcaption data-k="g10">Frames on transport</figcaption></figure>
+      <figure><img src="img/sections.jpg" alt="" loading="lazy"><figcaption data-k="g11">Formed steel sections</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <div class="kicker" data-k="inKicker">Industries served</div>
+      <h2 data-k="inTitle">Who we build for</h2>
+      <ul class="list">
+        <li data-k="i1">Industrial sector</li><li data-k="i2">Commercial sector</li><li data-k="i3">Government projects</li><li data-k="i4">Logistics &amp; warehouses</li><li data-k="i5">Medical &amp; educational</li>
+      </ul>
+    </div>
+    <div>
+      <div class="kicker" data-k="whyKicker">Why choose us</div>
+      <h2 data-k="whyTitle">Built right, delivered on time</h2>
+      <div class="why" id="why"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band hse">
+  <div class="wrap">
+    <div>
+      <div class="kicker" data-k="hseKicker">Health, safety &amp; environment</div>
+      <h2 data-k="hseTitle">Safety first, at every project phase</h2>
+      <p class="lead" style="margin-top:14px" data-k="hseLead">A safe working environment for every team member and every client.</p>
+    </div>
+    <ul>
+      <li><span class="hi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 0 1 16 0"/><path d="M2 15h20v3H2z"/><path d="M10 7.3V5h4v2.3"/></svg></span><span data-k="h1">Personal protective equipment for every team member</span></li>
+      <li><span class="hi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3z"/><path d="M8 21l4-5 4 5"/><path d="M7 9h6M7 12h9"/></svg></span><span data-k="h2">Regular safety training and drills</span></li>
+      <li><span class="hi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span data-k="h3">Compliance with Saudi occupational safety regulations</span></li>
+      <li><span class="hi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M7.5 10.5l2 2 3.5-4"/></svg></span><span data-k="h4">Quality checks at every stage of fabrication</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band paper" id="company">
+  <div class="wrap two">
+    <div>
+      <div class="kicker" data-k="coKicker">Official registration</div>
+      <h2 data-k="coTitle">A registered Saudi company</h2>
+      <p class="lead" style="margin-top:14px" data-k="coLead">Verify our registration directly with the Ministry of Commerce and ZATCA.</p>
+      <div class="verify">
+        <a class="btn btn-blue" href="https://mc.gov.sa" target="_blank" rel="noopener" data-k="v1">Ministry of Commerce</a>
+        <a class="btn btn-blue" href="https://zatca.gov.sa" target="_blank" rel="noopener" data-k="v2">ZATCA</a>
+      </div>
+    </div>
+    <table>
+      <tr><th data-k="t1">Company name</th><td>UFUQ STEEL · أُفُق الستيل</td></tr>
+      <tr><th data-k="t2">Entity type</th><td data-k="t2v">LLC — Single Person</td></tr>
+      <tr><th data-k="t3">Unified national no.</th><td>7052153686</td></tr>
+      <tr><th data-k="t4">Registration date</th><td>20/10/2025 · 28/04/1447 H</td></tr>
+      <tr><th data-k="t5">CR status</th><td class="ok" data-k="t5v">Active</td></tr>
+      <tr><th data-k="t6">Tax no. (TIN)</th><td>3143209125</td></tr>
+      <tr><th data-k="t7">ZATCA certificate no.</th><td>100251153392991</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="band paper contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="kicker" data-k="ctKicker">Contact us</div>
+      <h2 data-k="ctTitle">Tell us about your project</h2>
+      <a class="phone" href="tel:+966567760671">+966 56 776 0671</a>
+      <p class="lead" data-k="ctLead">Call or message us on WhatsApp — or send the details by email and we will get back to you with a quotation.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="tel:+966567760671" data-k="ctCall">Call us</a>
+        <a class="btn btn-ghost" href="https://wa.me/966567760671" target="_blank" rel="noopener" data-k="ctWa">WhatsApp</a>
+      </div>
+      <ul class="info">
+        <li><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 6l8 7 8-7"/></svg><span id="emailText"></span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-k="addr">Industrial Zone, Jeddah, Kingdom of Saudi Arabia</span></li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div class="f"><label for="fName" data-k="lName">Full name</label><input id="fName" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="fPhone" data-k="lPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" dir="ltr"></div>
+      <div class="f"><label for="fCo" data-k="lCo">Company</label><input id="fCo" name="company" autocomplete="organization"></div>
+      <div class="f"><label for="fType" data-k="lType">Project type</label>
+        <select id="fType" name="type">
+          <option data-k="o1">Steel structure (warehouse / factory / hangar)</option>
+          <option data-k="o2">Fabrication &amp; laser cutting</option>
+          <option data-k="o3">Coating &amp; fire protection</option>
+          <option data-k="o4">Canopies, stairs &amp; light steel</option>
+          <option data-k="o5">Erection &amp; installation</option>
+          <option data-k="o6">Other</option>
+        </select></div>
+      <div class="f full"><label for="fMsg" data-k="lMsg">Project details</label><textarea id="fMsg" name="message" data-kp="phMsg" placeholder="Location, size, timeline, drawings available…"></textarea></div>
+      <div class="sendrow">
+        <button class="btn btn-main" type="submit" data-k="sendEmail">Send by email</button>
+        <button class="btn btn-ghost" type="button" id="sendWa" data-k="sendWa">Send on WhatsApp</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="tb">
+    <div><img class="flogo" src="img/logo-main.png" width="800" height="424" alt="UFUQ STEEL"><small data-k="fb1">Company</small><b>UFUQ STEEL · أُفُق الستيل</b><br><span data-k="fb1v">Integrated metal projects &amp; fabrication works</span></div>
+    <div><small data-k="fb2">Location</small><b data-k="fb2v">Jeddah, KSA</b></div>
+    <div><small data-k="fb3">Unified no.</small><b>7052153686</b></div>
+    <div><small data-k="fb4">Phone</small><b dir="ltr">+966 56 776 0671</b></div>
+  </div>
+  <p style="max-width:1240px;margin:16px auto 0;font-size:13px">© <span id="yr"></span> UFUQ STEEL. <span data-k="rights">All rights reserved.</span></p>
+</footer>
+
+<dialog id="pd" aria-labelledby="pdTitle">
+  <button class="pd-x" id="pdClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="pd-grid">
+    <div class="pd-media" id="pdMedia">
+      <img id="pdImg" alt="">
+      <div class="pd-ph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v3h-5v10h5v3H5v-3h5V7H5z"/></svg><span id="pdPhName"></span></div>
+    </div>
+    <div class="pd-body">
+      <div class="kicker" data-k="prKicker">Products &amp; capabilities</div>
+      <h3 id="pdTitle"></h3>
+      <p class="lead" id="pdDesc"></p>
+      <div><a class="btn btn-main" href="#contact" id="pdQuote" data-k="pdQuote">Request a quote for this</a></div>
+      <div class="pd-nav">
+        <button type="button" id="pdPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="pdNext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <span id="pdCount" dir="ltr"></span>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<a class="wa" href="https://wa.me/966567760671" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const PHONE = '966567760671';
+const EMAIL = 'info@ufuqsteel.com';
+
+const products = [
+  ['stairs','Stairs fabrication & installation','تصنيع وتركيب السلالم','Steel staircases for buildings, plants and external escape routes — fabricated in our workshop and installed on site.','سلالم حديدية للمباني والمصانع وممرات الطوارئ الخارجية، تُصنَّع في ورشتنا وتُركَّب في الموقع.'],
+  ['canopies','Canopies & shades','تصنيع وتركيب المظلات','Car-park shades and entrance canopies on engineered steel frames, built for the Saudi climate.','مظلات مواقف السيارات ومظلات المداخل على هياكل حديدية مصممة هندسياً لتناسب أجواء المملكة.'],
+  ['sandblasting','Sandblasting & coating','معالجة المعادن بالترميل والطلاء','Surface preparation by sandblasting, then primer and finish coats for long-lasting corrosion protection.','تجهيز الأسطح بالترميل ثم طبقات الأساس والتشطيب لحماية طويلة الأمد من الصدأ.'],
+  ['armored-doors','Armored security doors','الأبواب المصفحة لأغراض الحماية','Reinforced steel doors for facilities, stores and equipment rooms.','أبواب حديدية مصفحة للمنشآت والمستودعات وغرف المعدات.'],
+  ['manhole-covers','Manhole covers','أغطية غرف التفتيش','Heavy-duty steel covers for manholes and inspection chambers, made to size.','أغطية حديدية شديدة التحمل لغرف التفتيش، حسب المقاس المطلوب.'],
+  ['roofing','Metal roofing & accessories','الأسقف المعدنية ولوازمها','Metal roof sheeting with flashings, gutters and accessories — supplied and installed.','ألواح الأسقف المعدنية مع الفلاشنج والمزاريب واللوازم، توريداً وتركيباً.'],
+  ['signs','Signs & directional boards','العلامات واللوحات الإرشادية','Steel sign frames, directional boards and support posts.','هياكل اللوحات واللوحات الإرشادية وأعمدتها الحديدية.'],
+  ['aluminium','Aluminium doors & windows','أبواب وشبابيك الألومنيوم','Aluminium doors and windows for commercial and residential buildings.','أبواب وشبابيك ألومنيوم للمباني التجارية والسكنية.'],
+  ['enclosures','Metal boxes & enclosures','العلب والصناديق المعدنية','Metal boxes, cabinets and enclosures for electrical and utility equipment.','علب وخزائن وصناديق معدنية للمعدات الكهربائية والخدمية.'],
+  ['poles','Floodlight & electric poles','أعمدة الكشافات والكهرباء','Tapered and straight steel poles for floodlights, street lighting and power lines.','أعمدة حديدية مخروطية ومستقيمة للكشافات وإنارة الطرق وخطوط الكهرباء.'],
+  ['handrails','Handrails, fences & light steel','الدرابزين والأسوار والمشغولات الخفيفة','Handrails, balustrades, fences, gates and coated safety bollards.','الدرابزين والحواجز والأسوار والبوابات وأعمدة الحماية المطلية.'],
+  ['frames','Prefabricated steel frames','وحدات الهياكل الحديدية الجاهزة','Prefabricated steel frame units — fabricated, coated and ready for fast erection on site.','وحدات هياكل حديدية جاهزة، مصنّعة ومدهونة وجاهزة للتركيب السريع في الموقع.'],
+  ['scaffolding','Scaffolding supply & erection','توريد وتركيب السقالات','Scaffolding supply and erection for construction and maintenance works.','توريد وتركيب السقالات لأعمال الإنشاء والصيانة.'],
+  ['garage-doors','Garage doors','تصنيع وتركيب أبواب الكراجات','Steel garage doors, fabricated and installed.','أبواب كراجات حديدية، تصنيعاً وتركيباً.'],
+  ['retail','Retail & supermarket fit-out','تجهيز المحلات والمعارض والسوبرماركت','Steel shelving, display units and fit-out works for shops, showrooms and supermarkets.','أرفف ووحدات عرض حديدية وأعمال تجهيز المحلات والمعارض والسوبرماركت.']
+];
+const why = [
+  ['Specialized engineering team','فريق هندسي متخصص'],
+  ['On-time delivery','الالتزام بالمواعيد'],
+  ['Competitive pricing','أسعار تنافسية'],
+  ['High execution quality','جودة تنفيذ عالية'],
+  ['Flexibility & adaptability','مرونة وسرعة استجابة'],
+  ['HSE standards','معايير الصحة والسلامة والبيئة'],
+  ['Modern equipment & technology','أحدث المعدات والتقنيات'],
+  ['Built to European specifications','مطابقة للمواصفات الأوروبية']
+];
+
+const AR = {
+  nAbout:'من نحن',nServices:'خدماتنا',nProducts:'منتجاتنا',nProjects:'أعمالنا',nCompany:'بيانات الشركة',nContact:'تواصل معنا',callNow:'اتصل الآن',
+  heroKicker:'هياكل معدنية · جدة، المملكة العربية السعودية',
+  heroTitle:'نبني بثقة… ونصنع الجودة من الحديد',
+  heroLead:'تصمم أُفُق الستيل وتصنّع وتدهن وتركّب الهياكل المعدنية للمستودعات والمصانع والهناجر والمشاريع التجارية في أنحاء المملكة — شريك متكامل من التصميم إلى التسليم، بخبرة تمتد إلى عام 2004.',
+  ctaQuote:'اطلب عرض سعر',f1a:'منذ 2004',f1b:'خبرة في التصنيع المعدني',f2a:'من التصميم إلى التسليم',f2b:'في مكان واحد',f3a:'مواصفات أوروبية',f3b:'التزام بمعايير السلامة السعودية',
+  dimTop:'ورشة التصنيع',dimSide:'جاهز للتسليم',heroCap:'حديد مصنّع ومحمّل للتوريد إلى الموقع — من ورشتنا.',
+  refTitle:'ثقة كبرى شركات التطوير، ومنها مجموعة طلعت مصطفى (TMG)',ref1:'شركة سعودية ذات مسؤولية محدودة · السجل نشط',ref2:'مطابقة للمواصفات الأوروبية',ref3:'معدات حديثة',
+  aboutKicker:'من نحن',aboutTitle:'شريك متكامل في الهياكل المعدنية، من الرسم إلى التركيب',
+  aboutLead:'أُفُق الستيل شركة ذات مسؤولية محدودة مسجلة في المملكة العربية السعودية ومقرها جدة، متخصصة في الهياكل المعدنية والتصنيع والتركيب. تعود خبرتنا إلى عام 2004، ونلتزم بتقديم حلول معدنية متكاملة بجودة عالية، في الوقت المحدد وبميزانية مناسبة.',
+  s1:'تأسست في مصر متخصصةً في التصنيع المعدني والترميل والدهان الإلكتروستاتيكي، وبنت ثقة كبرى الشركات ومنها مجموعة طلعت مصطفى (TMG).',
+  s2:'سُجّلت في جدة في 20 أكتوبر 2025 كشركة سعودية متخصصة في الهياكل المعدنية والتصنيع والتركيب.',
+  s3a:'اليوم',s3:'هياكل معدنية وقطع بالليزر ودهانات حرارية ومقاومة للحريق وترميل وتركيب — في مكان واحد.',
+  svcKicker:'نطاق الأعمال',svcTitle:'أربع خدمات وفريق واحد مسؤول',svcLead:'رسالتنا: حلول معدنية متكاملة بأعلى معايير الجودة والسلامة، في الوقت المحدد وبالميزانية المناسبة.',
+  c1:'الهياكل المعدنية',c1a:'تصميم وتصنيع',c1b:'مستودعات',c1c:'مصانع',c1d:'هناجر',
+  c2:'أعمال التصنيع',c2a:'قص وتشكيل الحديد',c2b:'القطع بالليزر',c2c:'اللحام والتجميع',c2d:'الترميل',
+  c3:'الدهانات والحماية',c3a:'دهانات مقاومة للصدأ',c3b:'دهان حراري',c3c:'دهان مقاوم للحريق',c3d:'معالجة الأسطح',
+  c4:'التركيب والتنفيذ',c4a:'تركيب الهياكل',c4b:'الأسقف المعدنية',c4c:'أعمال الكلادينج',c4d:'الصيانة والتوسعة',
+  prKicker:'مجالات العمل',prTitle:'ما نصنّعه ونركّبه',
+  pjKicker:'أعمالنا',pjTitle:'من أرض ورشتنا',pjLead:'صور حقيقية لمكوّنات مصنّعة وقطاعات جاهزة وشحنات في طريقها للتسليم.',
+  g1:'إطارات جاهزة للتسليم',g2:'جسور مجمّعة بطبقة أساس',g3:'ألواح ربط وعناصر إنشائية',g4:'ألواح حديدية محمّلة للموقع',g5:'أقفاص تسليح',g6:'عناصر إنشائية منحنية',g7:'قطاعات أعمدة صندوقية',g8:'أعمدة حماية مطلية',g9:'مغلّفة على منصات للشحن',g10:'إطارات على النقل',g11:'قطاعات حديد مشكّلة',
+  inKicker:'القطاعات التي نخدمها',inTitle:'لمن نبني',i1:'القطاع الصناعي',i2:'القطاع التجاري',i3:'المشاريع الحكومية',i4:'المستودعات اللوجستية',i5:'المشاريع الطبية والتعليمية',
+  whyKicker:'مميزاتنا',whyTitle:'تنفيذ متقن وتسليم في الموعد',
+  hseKicker:'الصحة والسلامة والبيئة',hseTitle:'السلامة أولاً في كل مراحل المشروع',hseLead:'بيئة عمل آمنة لجميع العاملين والعملاء.',
+  h1:'توفير معدات الحماية الشخصية لكل أفراد الفريق',h2:'تدريبات دورية على إجراءات السلامة',h3:'الالتزام بلوائح السلامة المهنية في المملكة',h4:'فحص الجودة في كل مرحلة من مراحل التصنيع',
+  coKicker:'البيانات الرسمية',coTitle:'شركة سعودية مسجلة',coLead:'يمكنك التحقق من تسجيلنا مباشرة لدى وزارة التجارة وهيئة الزكاة والضريبة والجمارك.',v1:'وزارة التجارة',v2:'هيئة الزكاة والضريبة والجمارك',
+  t1:'اسم الشركة',t2:'نوع الكيان',t2v:'شركة ذات مسؤولية محدودة — شخص واحد',t3:'الرقم الوطني الموحد',t4:'تاريخ التسجيل',t5:'حالة السجل',t5v:'نشط',t6:'الرقم الضريبي',t7:'رقم شهادة الزكاة والضريبة',
+  ctKicker:'تواصل معنا',ctTitle:'حدّثنا عن مشروعك',ctLead:'اتصل بنا أو راسلنا على واتساب — أو أرسل التفاصيل بالبريد الإلكتروني وسنعود إليك بعرض سعر.',ctCall:'اتصل بنا',ctWa:'واتساب',
+  addr:'المنطقة الصناعية، جدة، المملكة العربية السعودية',
+  lName:'الاسم الكامل',lPhone:'رقم الجوال',lCo:'الشركة',lType:'نوع المشروع',lMsg:'تفاصيل المشروع',phMsg:'الموقع، المساحة، المدة الزمنية، توفر المخططات…',
+  o1:'هيكل معدني (مستودع / مصنع / هنجر)',o2:'تصنيع وقطع بالليزر',o3:'دهانات وحماية من الحريق',o4:'مظلات وسلالم ومشغولات خفيفة',o5:'تركيب وتنفيذ',o6:'أخرى',
+  sendEmail:'إرسال بالبريد',sendWa:'إرسال عبر واتساب',
+  fb1:'الشركة',fb1v:'مشاريع معدنية متكاملة وأعمال تصنيع',fb2:'الموقع',fb2v:'جدة، المملكة العربية السعودية',fb3:'الرقم الموحد',fb4:'الهاتف',rights:'جميع الحقوق محفوظة.',
+  needName:'يرجى كتابة اسمك.',tagline:'دقة في الحديد… وقوة تستحق الثقة',pdQuote:'اطلب عرض سعر لهذا المنتج',mailOpen:'سيفتح تطبيق البريد برسالتك. إن لم يفتح، راسلنا على ',waOpen:'سيفتح واتساب برسالتك.',
+  altHero:'حديد مصنّع محمّل على مقطورة داخل ورشة أُفُق الستيل',altPoles:'أعمدة حديدية مخروطية مغلّفة وجاهزة للشحن'
+};
+const EN = {needName:'Please enter your name.',mailOpen:'Your email app should open with the message. If it does not, email us at ',waOpen:'WhatsApp should open with your message.'};
+
+const ticker = [
+  ['Steel Structures','الهياكل المعدنية'],['Fabrication','التصنيع'],['Laser Cutting','القطع بالليزر'],
+  ['Thermal Coating','الدهان الحراري'],['Fire Protection','الحماية من الحريق'],['Sand Blasting','الترميل'],
+  ['Warehouses & Hangars','المستودعات والهناجر'],['Steel Erection','تركيب الهياكل']
+];
+const svgTile = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M12 7v10"/></svg>';
+const svgCheck = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+const tiles = document.getElementById('tiles'), whyEl = document.getElementById('why'), track = document.getElementById('track');
+let lang = 'en';
+try { if (localStorage.getItem('ufuq-lang') === 'ar') lang = 'ar'; } catch (e) {}
+
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const renderLists = () => {
+  const i = lang === 'ar' ? 1 : 0;
+  tiles.innerHTML = products.map((p, n) => '<button type="button" class="tile" data-n="' + n + '">' + svgTile + '<span>' + esc(p[i + 1]) + '</span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg></button>').join('');
+  whyEl.innerHTML = why.map(p => '<div>' + svgCheck + '<span>' + esc(p[i]) + '</span></div>').join('');
+  const run = ticker.map(p => '<span>' + esc(p[i]) + '</span>').join('');
+  track.innerHTML = run + run;
+  reveal();
+};
+
+/* scroll reveal */
+const motionOK = 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io = motionOK ? new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }) : null;
+function reveal() {
+  if (!io) return;
+  const sel = '.head, .card, .tile, .gallery figure, .steps li, .list li, .why div, .hse li, .hse h2, table, form, .split > img, .split > div > h2, .ref strong, .contact h2, .verify';
+  document.querySelectorAll(sel).forEach(el => {
+    if (el.classList.contains('reveal')) return;
+    const sibs = [...el.parentElement.children];
+    el.style.setProperty('--d', (Math.min(sibs.indexOf(el), 8) * 0.07) + 's');
+    el.classList.add('reveal'); io.observe(el);
+  });
+}
+
+/* header shadow on scroll */
+const hdr = document.querySelector('header');
+const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > 12);
+window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+document.querySelectorAll('[data-k]').forEach(el => { EN[el.dataset.k] = el.textContent; });
+document.querySelectorAll('[data-ka]').forEach(el => { EN[el.dataset.ka] = el.alt; });
+document.querySelectorAll('[data-kp]').forEach(el => { EN[el.dataset.kp] = el.placeholder; });
+const t = k => (lang === 'ar' ? AR[k] : EN[k]) || EN[k] || '';
+
+const apply = () => {
+  const root = document.documentElement;
+  root.lang = lang; root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-k]').forEach(el => { const v = t(el.dataset.k); if (v) el.textContent = v; });
+  document.querySelectorAll('[data-ka]').forEach(el => { el.alt = t(el.dataset.ka); });
+  document.querySelectorAll('[data-kp]').forEach(el => { el.placeholder = t(el.dataset.kp); });
+  const b = document.getElementById('lang');
+  b.textContent = lang === 'ar' ? 'English' : 'عربي';
+  b.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+  renderLists();
+  try { localStorage.setItem('ufuq-lang', lang); } catch (e) {}
+};
+
+document.getElementById('lang').addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; apply(); });
+document.getElementById('emailText').textContent = EMAIL;
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+const form = document.getElementById('form'), status = document.getElementById('status');
+const message = () => {
+  const f = form.elements;
+  if (!f.name.value.trim()) { status.textContent = t('needName'); f.name.focus(); return null; }
+  return [
+    (lang === 'ar' ? 'الاسم: ' : 'Name: ') + f.name.value.trim(),
+    (lang === 'ar' ? 'الجوال: ' : 'Phone: ') + f.phone.value.trim(),
+    (lang === 'ar' ? 'الشركة: ' : 'Company: ') + f.company.value.trim(),
+    (lang === 'ar' ? 'نوع المشروع: ' : 'Project type: ') + f.type.value,
+    '',
+    f.message.value.trim()
+  ].join('\n');
+};
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const body = message(); if (!body) return;
+  const subject = (lang === 'ar' ? 'طلب عرض سعر — ' : 'Quotation request — ') + form.elements.type.value;
+  status.textContent = t('mailOpen') + EMAIL;
+  window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+document.getElementById('sendWa').addEventListener('click', () => {
+  const body = message(); if (!body) return;
+  status.textContent = t('waOpen');
+  const a = document.createElement('a');
+  a.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(body);
+  a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
+});
+
+/* product photo popup */
+const pd = document.getElementById('pd'), pdMedia = document.getElementById('pdMedia'), pdImg = document.getElementById('pdImg');
+let cur = 0;
+const showProduct = n => {
+  cur = (n + products.length) % products.length;
+  const p = products[cur], i = lang === 'ar' ? 1 : 0, name = p[1 + i];
+  document.getElementById('pdTitle').textContent = name;
+  document.getElementById('pdPhName').textContent = name;
+  document.getElementById('pdDesc').textContent = p[3 + i];
+  document.getElementById('pdCount').textContent = (cur + 1) + ' / ' + products.length;
+  pdImg.alt = name;
+  pdMedia.classList.remove('has');
+  const slug = p[0]; pdImg.dataset.slug = slug;
+  pdImg.onload = () => { if (pdImg.dataset.slug === slug) pdMedia.classList.add('has'); };
+  pdImg.onerror = () => { if (pdImg.dataset.slug === slug) pdMedia.classList.remove('has'); };
+  pdImg.src = 'img/products/' + slug + '.jpg';
+};
+tiles.addEventListener('click', e => {
+  const b = e.target.closest('.tile'); if (!b) return;
+  showProduct(+b.dataset.n);
+  if (typeof pd.showModal === 'function') pd.showModal(); else pd.setAttribute('open', '');
+});
+const closePd = () => { if (typeof pd.close === 'function') pd.close(); else pd.removeAttribute('open'); };
+document.getElementById('pdClose').addEventListener('click', closePd);
+pd.addEventListener('click', e => { if (e.target === pd) closePd(); });
+document.getElementById('pdPrev').addEventListener('click', () => showProduct(cur - 1));
+document.getElementById('pdNext').addEventListener('click', () => showProduct(cur + 1));
+pd.addEventListener('keydown', e => {
+  const rtl = lang === 'ar';
+  if (e.key === 'ArrowRight') showProduct(cur + (rtl ? -1 : 1));
+  if (e.key === 'ArrowLeft') showProduct(cur + (rtl ? 1 : -1));
+});
+document.getElementById('pdQuote').addEventListener('click', () => {
+  const p = products[cur], msg = form.elements.message;
+  const line = (lang === 'ar' ? 'المنتج: ' : 'Product: ') + p[lang === 'ar' ? 2 : 1];
+  if (!msg.value.includes(line)) msg.value = line + (msg.value ? '\n' + msg.value : '\n');
+  closePd();
+});
+document.getElementById('lang').addEventListener('click', () => { if (pd.open) showProduct(cur); });
+
+apply();
+}
+</script>
+</body>
+</html>
