@@ -36,7 +36,7 @@ export default function Footer({ c }: { c: Content }) {
           <span>
             © <Year /> {c.company.name}. {f.rights}
           </span>
-          <a href={`mailto:${c.contact.email}`} className="font-semibold text-blue hover:underline">
+          <a href={`mailto:${c.contact.email}`} className="-my-3 py-3 font-semibold text-blue hover:underline">
             {c.contact.email}
           </a>
         </p>

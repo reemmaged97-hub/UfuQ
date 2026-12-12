@@ -5,6 +5,7 @@ import '../globals.css';
 import { dirOf, isLocale, locales, LANG_KEY } from '@/lib/i18n';
 import { getContent } from '@/lib/content';
 import { BASE_PATH, SITE_URL } from '@/lib/site';
+import { InlineScript } from '@/components/InlineScript';
 
 const barlow = Barlow_Condensed({
   subsets: ['latin'],
@@ -111,7 +112,7 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        <InlineScript html={bootScript} />
       </head>
       <body>{children}</body>
     </html>

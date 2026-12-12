@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/site';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const languages = { en: `${SITE_URL}/en/`, ar: `${SITE_URL}/ar/` };
+  const languages = { en: `${SITE_URL}/en/`, ar: `${SITE_URL}/ar/`, 'x-default': `${SITE_URL}/en/` };
   return (['en', 'ar'] as const).map((l) => ({
     url: `${SITE_URL}/${l}/`,
     lastModified: new Date(),

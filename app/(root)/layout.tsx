@@ -5,7 +5,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'UFUQ STEEL',
   alternates: {
-    canonical: `${SITE_URL}/en/`,
     languages: { en: `${SITE_URL}/en/`, ar: `${SITE_URL}/ar/`, 'x-default': `${SITE_URL}/en/` },
   },
   robots: { index: false, follow: true },

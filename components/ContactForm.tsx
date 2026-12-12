@@ -38,7 +38,10 @@ type Labels = {
 type Status = 'idle' | 'sending' | 'success';
 type Toast = { kind: 'success' | 'error' | 'info'; text: string; id: number } | null;
 
-const digits = (s: string) => s.replace(/\D/g, '');
+/** Arabic-Indic (٠-٩) and Persian (۰-۹) digits -> 0-9, so numbers typed on Arabic keyboards validate. */
+const toLatin = (s: string) => s.replace(/[\u0660-\u0669\u06F0-\u06F9]/g, (c) => String((c.charCodeAt(0) & 0xf) % 10));
+const digits = (s: string) => toLatin(s).replace(/\D/g, '');
+const badPhone = (p: string) => digits(p).length < 7 || digits(p).length > 15 || /[^\d\s+()-]/.test(toLatin(p));
 let toastSeq = 0;
 
 export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; whatsapp: string; siteName: string }) {
@@ -83,13 +86,13 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
   const read = () => {
     const f = formRef.current!;
     const v = (n: string) => ((f.elements.namedItem(n) as HTMLInputElement | null)?.value || '').trim();
-    return { name: v('name'), phone: v('phone'), company: v('company'), type: v('type'), message: message.trim(), bot: (f.elements.namedItem('botcheck') as HTMLInputElement).checked };
+    return { name: v('name'), phone: toLatin(v('phone')), company: v('company'), type: v('type'), message: message.trim(), bot: (f.elements.namedItem('botcheck') as HTMLInputElement).checked };
   };
 
   const validate = (d: ReturnType<typeof read>) => {
     const e: { name?: string; phone?: string } = {};
     if (!d.name) e.name = t.needName;
-    if (d.phone && (digits(d.phone).length < 7 || digits(d.phone).length > 15 || /[^\d\s+()-]/.test(d.phone))) e.phone = t.badPhone;
+    if (d.phone && badPhone(d.phone)) e.phone = t.badPhone;
     setErrors(e);
     const first = e.name ? 'name' : e.phone ? 'phone' : null;
     if (first) (formRef.current!.elements.namedItem(first) as HTMLElement).focus();
@@ -159,13 +162,14 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
   const onFieldInput = (name: 'name' | 'phone') => {
     if (!errors[name]) return;
     const d = read();
-    const ok = name === 'name' ? !!d.name : !d.phone || (digits(d.phone).length >= 7 && digits(d.phone).length <= 15 && !/[^\d\s+()-]/.test(d.phone));
+    const ok = name === 'name' ? !!d.name : !d.phone || !badPhone(d.phone);
     if (ok) setErrors((e) => ({ ...e, [name]: undefined }));
   };
 
   return (
     <>
-      <form ref={formRef} noValidate onSubmit={onSubmit} className="grid gap-5" data-form>
+      {/* method="post": if someone submits before the script loads, the details never end up in the URL. */}
+      <form ref={formRef} method="post" noValidate onSubmit={onSubmit} className="grid gap-5" data-form>
         <div className="grid gap-5 sm:grid-cols-2">
           <div className="field" data-field>
             <label htmlFor={`${uid}-name`}>
@@ -276,7 +280,7 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
         </div>
       </form>
 
-      <div aria-live="polite" role="status" className="contents">
+      <div aria-live="polite" role="status">
         {toast && (
           <div ref={toastRef} key={toast.id} className={`toast is-${toast.kind}`}>
             <p className="flex-1 pt-0.5">{toast.text}</p>

@@ -4,9 +4,10 @@
 // Runs automatically before `npm run dev`, `npm run build` and `npm run lint`.
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = fileURLToPath(new URL('..', import.meta.url));
 const ASSETS = path.join(root, 'assets');
 const OUT = path.join(root, 'public', 'img');
 const PUBLIC = path.join(root, 'public');
