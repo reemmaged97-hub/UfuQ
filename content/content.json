@@ -1,0 +1,1147 @@
+{
+  "_note": "All website copy in English and Arabic. Keys match the reference site (reference/index.html). Arabic is right-to-left.",
+  "company": {
+    "legalName": {
+      "en": "UFUQ STEEL",
+      "ar": "شركة أُفُق الستيل"
+    },
+    "logoWordmark": "UfuqSteel",
+    "descriptor": {
+      "en": "Integrated Metal Projects & Fabrication Works",
+      "ar": "مشاريع معدنية متكاملة وأعمال تصنيع"
+    },
+    "tagline": {
+      "en": "Precision in steel. Strength you can trust.",
+      "ar": "دقة في الحديد… وقوة تستحق الثقة"
+    },
+    "slogan": {
+      "en": "We build with confidence. We craft quality from steel.",
+      "ar": "نبني بثقة… ونصنع الجودة من الحديد"
+    },
+    "entityType": {
+      "en": "LLC — Single Person",
+      "ar": "شركة ذات مسؤولية محدودة — شخص واحد"
+    },
+    "unifiedNationalNo": "7052153686",
+    "registrationDate": {
+      "gregorian": "20/10/2025",
+      "hijri": "28/04/1447 H"
+    },
+    "crStatus": {
+      "en": "Active",
+      "ar": "نشط"
+    },
+    "taxNo": "3143209125",
+    "zatcaCertificateNo": "100251153392991",
+    "verifyLinks": {
+      "ministryOfCommerce": "https://mc.gov.sa",
+      "zatca": "https://zatca.gov.sa"
+    },
+    "foundedOrigin": {
+      "year": 2004,
+      "en": "Founded in Egypt",
+      "ar": "تأسست في مصر"
+    },
+    "reference": {
+      "en": "Talaat Moustafa Group (TMG)",
+      "ar": "مجموعة طلعت مصطفى (TMG)"
+    }
+  },
+  "contact": {
+    "phoneDisplay": "+966 56 776 0671",
+    "phoneE164": "+966567760671",
+    "whatsappLink": "https://wa.me/966567760671",
+    "email": "info@ufuqsteel.com",
+    "address": {
+      "en": "Industrial Zone, Jeddah, Kingdom of Saudi Arabia",
+      "ar": "المنطقة الصناعية، جدة، المملكة العربية السعودية"
+    },
+    "rules": "Only this one phone number and this one email. Do not show any personal names, personal phone numbers or personal emails."
+  },
+  "visionMission": {
+    "kicker": {
+      "en": "Vision & mission",
+      "ar": "الرؤية والرسالة"
+    },
+    "vision": {
+      "en": "To be a leading company in the steel structures sector, achieving excellence in quality and execution.",
+      "ar": "أن نكون من الشركات الرائدة في قطاع الهياكل المعدنية، محققين التميز في الجودة والتنفيذ."
+    },
+    "mission": {
+      "en": "To deliver integrated steel solutions with the highest standards of quality and safety, on time and on budget, exceeding client expectations.",
+      "ar": "تقديم حلول متكاملة بأعلى معايير الجودة والسلامة، في الوقت المحدد وبميزانية مناسبة، وتجاوز توقعات عملائنا."
+    }
+  },
+  "coreValues": [
+    {
+      "en": "Quality",
+      "ar": "الجودة",
+      "textEn": "Highest quality standards at every stage",
+      "textAr": "أعلى معايير الجودة في كل مرحلة"
+    },
+    {
+      "en": "Commitment",
+      "ar": "الالتزام",
+      "textEn": "Respecting deadlines and contracts, always",
+      "textAr": "احترام المواعيد والعقود دائماً"
+    },
+    {
+      "en": "Safety first",
+      "ar": "السلامة أولاً",
+      "textEn": "A safe work environment for every individual",
+      "textAr": "بيئة عمل آمنة لكل فرد"
+    },
+    {
+      "en": "Innovation",
+      "ar": "الابتكار",
+      "textEn": "Engineering solutions that exceed expectations",
+      "textAr": "حلول هندسية تتجاوز التوقعات"
+    },
+    {
+      "en": "Client satisfaction",
+      "ar": "رضا العملاء",
+      "textEn": "A satisfied client is our greatest achievement",
+      "textAr": "عميل راضٍ هو أكبر إنجازاتنا"
+    }
+  ],
+  "sections": {
+    "nav": {
+      "nAbout": {
+        "en": "About",
+        "ar": "من نحن"
+      },
+      "nServices": {
+        "en": "Services",
+        "ar": "خدماتنا"
+      },
+      "nProducts": {
+        "en": "Products",
+        "ar": "منتجاتنا"
+      },
+      "nProjects": {
+        "en": "Our work",
+        "ar": "أعمالنا"
+      },
+      "nCompany": {
+        "en": "Company data",
+        "ar": "بيانات الشركة"
+      },
+      "nContact": {
+        "en": "Contact",
+        "ar": "تواصل معنا"
+      },
+      "callNow": {
+        "en": "Call now",
+        "ar": "اتصل الآن"
+      }
+    },
+    "hero": {
+      "tagline": {
+        "en": "Precision in steel. Strength you can trust.",
+        "ar": "دقة في الحديد… وقوة تستحق الثقة"
+      },
+      "heroKicker": {
+        "en": "Steel structures · Jeddah, Saudi Arabia",
+        "ar": "هياكل معدنية · جدة، المملكة العربية السعودية"
+      },
+      "heroTitle": {
+        "en": "We build with confidence. We craft quality from steel.",
+        "ar": "نبني بثقة… ونصنع الجودة من الحديد"
+      },
+      "heroLead": {
+        "en": "UFUQ STEEL designs, fabricates, coats and erects steel for warehouses, factories, hangars and commercial projects across the Kingdom — one integrated partner from design to delivery, with expertise going back to 2004.",
+        "ar": "تصمم أُفُق الستيل وتصنّع وتدهن وتركّب الهياكل المعدنية للمستودعات والمصانع والهناجر والمشاريع التجارية في أنحاء المملكة — شريك متكامل من التصميم إلى التسليم، بخبرة تمتد إلى عام 2004."
+      },
+      "ctaQuote": {
+        "en": "Request a quote",
+        "ar": "اطلب عرض سعر"
+      },
+      "f1a": {
+        "en": "Since 2004",
+        "ar": "منذ 2004"
+      },
+      "f1b": {
+        "en": "Metal fabrication expertise",
+        "ar": "خبرة في التصنيع المعدني"
+      },
+      "f2a": {
+        "en": "Design → Delivery",
+        "ar": "من التصميم إلى التسليم"
+      },
+      "f2b": {
+        "en": "Under one roof",
+        "ar": "في مكان واحد"
+      },
+      "f3a": {
+        "en": "European specs",
+        "ar": "مواصفات أوروبية"
+      },
+      "f3b": {
+        "en": "Saudi HSE compliance",
+        "ar": "التزام بمعايير السلامة السعودية"
+      },
+      "dimTop": {
+        "en": "Fabrication floor",
+        "ar": "ورشة التصنيع"
+      },
+      "dimSide": {
+        "en": "Ready for delivery",
+        "ar": "جاهز للتسليم"
+      },
+      "heroCap": {
+        "en": "Fabricated steel loaded for site delivery — from our own workshop.",
+        "ar": "حديد مصنّع ومحمّل للتوريد إلى الموقع — من ورشتنا."
+      }
+    },
+    "references": {
+      "refTitle": {
+        "en": "Trusted by major developers, including Talaat Moustafa Group (TMG)",
+        "ar": "ثقة كبرى شركات التطوير، ومنها مجموعة طلعت مصطفى (TMG)"
+      },
+      "ref1": {
+        "en": "Saudi LLC · registration active",
+        "ar": "شركة سعودية ذات مسؤولية محدودة · السجل نشط"
+      },
+      "ref2": {
+        "en": "Built to European specifications",
+        "ar": "مطابقة للمواصفات الأوروبية"
+      },
+      "ref3": {
+        "en": "Modern equipment",
+        "ar": "معدات حديثة"
+      }
+    },
+    "about": {
+      "aboutKicker": {
+        "en": "About us",
+        "ar": "من نحن"
+      },
+      "aboutTitle": {
+        "en": "An integrated steel partner, from drawing to erection",
+        "ar": "شريك متكامل في الهياكل المعدنية، من الرسم إلى التركيب"
+      },
+      "aboutLead": {
+        "en": "UFUQ STEEL is a Saudi-registered LLC based in Jeddah, specializing in steel structures, metal fabrication and installation. Our expertise goes back to 2004, built on high quality and a firm commitment to complete metal solutions — delivered on time and on budget.",
+        "ar": "أُفُق الستيل شركة ذات مسؤولية محدودة مسجلة في المملكة العربية السعودية ومقرها جدة، متخصصة في الهياكل المعدنية والتصنيع والتركيب. تعود خبرتنا إلى عام 2004، ونلتزم بتقديم حلول معدنية متكاملة بجودة عالية، في الوقت المحدد وبميزانية مناسبة."
+      },
+      "s1": {
+        "en": "Founded in Egypt as a metal fabrication, sandblasting and powder-coating specialist, trusted by major developers including Talaat Moustafa Group (TMG).",
+        "ar": "تأسست في مصر متخصصةً في التصنيع المعدني والترميل والدهان الإلكتروستاتيكي، وبنت ثقة كبرى الشركات ومنها مجموعة طلعت مصطفى (TMG)."
+      },
+      "s2": {
+        "en": "Registered in Jeddah on 20 October 2025 as a Saudi LLC focused on steel structures, fabrication and installation.",
+        "ar": "سُجّلت في جدة في 20 أكتوبر 2025 كشركة سعودية متخصصة في الهياكل المعدنية والتصنيع والتركيب."
+      },
+      "s3a": {
+        "en": "Today",
+        "ar": "اليوم"
+      },
+      "s3": {
+        "en": "Steel structures, laser cutting, thermal and fire-protection coating, sandblasting and erection — all under one roof.",
+        "ar": "هياكل معدنية وقطع بالليزر ودهانات حرارية ومقاومة للحريق وترميل وتركيب — في مكان واحد."
+      }
+    },
+    "services": {
+      "svcKicker": {
+        "en": "Scope of work",
+        "ar": "نطاق الأعمال"
+      },
+      "svcTitle": {
+        "en": "Four services, one accountable team",
+        "ar": "أربع خدمات وفريق واحد مسؤول"
+      },
+      "svcLead": {
+        "en": "Our mission: integrated steel solutions to the highest standards of quality and safety, on time and on budget.",
+        "ar": "رسالتنا: حلول معدنية متكاملة بأعلى معايير الجودة والسلامة، في الوقت المحدد وبالميزانية المناسبة."
+      },
+      "c1": {
+        "en": "Steel Structures",
+        "ar": "الهياكل المعدنية"
+      },
+      "c1a": {
+        "en": "Design & fabrication",
+        "ar": "تصميم وتصنيع"
+      },
+      "c1b": {
+        "en": "Warehouses",
+        "ar": "مستودعات"
+      },
+      "c1c": {
+        "en": "Factories",
+        "ar": "مصانع"
+      },
+      "c1d": {
+        "en": "Hangars",
+        "ar": "هناجر"
+      },
+      "c2": {
+        "en": "Fabrication Works",
+        "ar": "أعمال التصنيع"
+      },
+      "c2a": {
+        "en": "Cutting & forming",
+        "ar": "قص وتشكيل الحديد"
+      },
+      "c2b": {
+        "en": "Laser cutting",
+        "ar": "القطع بالليزر"
+      },
+      "c2c": {
+        "en": "Welding & assembly",
+        "ar": "اللحام والتجميع"
+      },
+      "c2d": {
+        "en": "Sandblasting",
+        "ar": "الترميل"
+      },
+      "c3": {
+        "en": "Coating & Protection",
+        "ar": "الدهانات والحماية"
+      },
+      "c3a": {
+        "en": "Anti-rust coating",
+        "ar": "دهانات مقاومة للصدأ"
+      },
+      "c3b": {
+        "en": "Thermal coating",
+        "ar": "دهان حراري"
+      },
+      "c3c": {
+        "en": "Fire-protection coating",
+        "ar": "دهان مقاوم للحريق"
+      },
+      "c3d": {
+        "en": "Surface treatment",
+        "ar": "معالجة الأسطح"
+      },
+      "c4": {
+        "en": "Erection & Installation",
+        "ar": "التركيب والتنفيذ"
+      },
+      "c4a": {
+        "en": "Steel erection",
+        "ar": "تركيب الهياكل"
+      },
+      "c4b": {
+        "en": "Metal roofing",
+        "ar": "الأسقف المعدنية"
+      },
+      "c4c": {
+        "en": "Cladding works",
+        "ar": "أعمال الكلادينج"
+      },
+      "c4d": {
+        "en": "Maintenance & extension",
+        "ar": "الصيانة والتوسعة"
+      }
+    },
+    "products": {
+      "prKicker": {
+        "en": "Products & capabilities",
+        "ar": "مجالات العمل"
+      },
+      "prTitle": {
+        "en": "What we fabricate and install",
+        "ar": "ما نصنّعه ونركّبه"
+      },
+      "pdQuote": {
+        "en": "Request a quote for this",
+        "ar": "اطلب عرض سعر لهذا المنتج"
+      }
+    },
+    "projects": {
+      "pjKicker": {
+        "en": "Our work",
+        "ar": "أعمالنا"
+      },
+      "pjTitle": {
+        "en": "From our workshop floor",
+        "ar": "من أرض ورشتنا"
+      },
+      "pjLead": {
+        "en": "Real photos of fabricated components, finished sections and loads ready for delivery.",
+        "ar": "صور حقيقية لمكوّنات مصنّعة وقطاعات جاهزة وشحنات في طريقها للتسليم."
+      },
+      "g1": {
+        "en": "Finished frames ready for delivery",
+        "ar": "إطارات جاهزة للتسليم"
+      },
+      "g2": {
+        "en": "Built-up beams, primed",
+        "ar": "جسور مجمّعة بطبقة أساس"
+      },
+      "g3": {
+        "en": "Connection plates & members",
+        "ar": "ألواح ربط وعناصر إنشائية"
+      },
+      "g4": {
+        "en": "Steel panels loaded for site",
+        "ar": "ألواح حديدية محمّلة للموقع"
+      },
+      "g5": {
+        "en": "Reinforcement cages",
+        "ar": "أقفاص تسليح"
+      },
+      "g6": {
+        "en": "Curved structural members",
+        "ar": "عناصر إنشائية منحنية"
+      },
+      "g7": {
+        "en": "Box column sections",
+        "ar": "قطاعات أعمدة صندوقية"
+      },
+      "g8": {
+        "en": "Coated safety bollards",
+        "ar": "أعمدة حماية مطلية"
+      },
+      "g9": {
+        "en": "Packed and palletised for dispatch",
+        "ar": "مغلّفة على منصات للشحن"
+      },
+      "g10": {
+        "en": "Frames on transport",
+        "ar": "إطارات على النقل"
+      },
+      "g11": {
+        "en": "Formed steel sections",
+        "ar": "قطاعات حديد مشكّلة"
+      }
+    },
+    "industries": {
+      "inKicker": {
+        "en": "Industries served",
+        "ar": "القطاعات التي نخدمها"
+      },
+      "inTitle": {
+        "en": "Who we build for",
+        "ar": "لمن نبني"
+      },
+      "i1": {
+        "en": "Industrial sector",
+        "ar": "القطاع الصناعي"
+      },
+      "i2": {
+        "en": "Commercial sector",
+        "ar": "القطاع التجاري"
+      },
+      "i3": {
+        "en": "Government projects",
+        "ar": "المشاريع الحكومية"
+      },
+      "i4": {
+        "en": "Logistics & warehouses",
+        "ar": "المستودعات اللوجستية"
+      },
+      "i5": {
+        "en": "Medical & educational",
+        "ar": "المشاريع الطبية والتعليمية"
+      }
+    },
+    "whyUs": {
+      "whyKicker": {
+        "en": "Why choose us",
+        "ar": "مميزاتنا"
+      },
+      "whyTitle": {
+        "en": "Built right, delivered on time",
+        "ar": "تنفيذ متقن وتسليم في الموعد"
+      }
+    },
+    "hse": {
+      "hseKicker": {
+        "en": "Health, safety & environment",
+        "ar": "الصحة والسلامة والبيئة"
+      },
+      "hseTitle": {
+        "en": "Safety first, at every project phase",
+        "ar": "السلامة أولاً في كل مراحل المشروع"
+      },
+      "hseLead": {
+        "en": "A safe working environment for every team member and every client.",
+        "ar": "بيئة عمل آمنة لجميع العاملين والعملاء."
+      },
+      "h1": {
+        "en": "Personal protective equipment for every team member",
+        "ar": "توفير معدات الحماية الشخصية لكل أفراد الفريق"
+      },
+      "h2": {
+        "en": "Regular safety training and drills",
+        "ar": "تدريبات دورية على إجراءات السلامة"
+      },
+      "h3": {
+        "en": "Compliance with Saudi occupational safety regulations",
+        "ar": "الالتزام بلوائح السلامة المهنية في المملكة"
+      },
+      "h4": {
+        "en": "Quality checks at every stage of fabrication",
+        "ar": "فحص الجودة في كل مرحلة من مراحل التصنيع"
+      }
+    },
+    "registration": {
+      "coKicker": {
+        "en": "Official registration",
+        "ar": "البيانات الرسمية"
+      },
+      "coTitle": {
+        "en": "A registered Saudi company",
+        "ar": "شركة سعودية مسجلة"
+      },
+      "coLead": {
+        "en": "Verify our registration directly with the Ministry of Commerce and ZATCA.",
+        "ar": "يمكنك التحقق من تسجيلنا مباشرة لدى وزارة التجارة وهيئة الزكاة والضريبة والجمارك."
+      },
+      "v1": {
+        "en": "Ministry of Commerce",
+        "ar": "وزارة التجارة"
+      },
+      "v2": {
+        "en": "ZATCA",
+        "ar": "هيئة الزكاة والضريبة والجمارك"
+      },
+      "t1": {
+        "en": "Company name",
+        "ar": "اسم الشركة"
+      },
+      "t2": {
+        "en": "Entity type",
+        "ar": "نوع الكيان"
+      },
+      "t2v": {
+        "en": "LLC — Single Person",
+        "ar": "شركة ذات مسؤولية محدودة — شخص واحد"
+      },
+      "t3": {
+        "en": "Unified national no.",
+        "ar": "الرقم الوطني الموحد"
+      },
+      "t4": {
+        "en": "Registration date",
+        "ar": "تاريخ التسجيل"
+      },
+      "t5": {
+        "en": "CR status",
+        "ar": "حالة السجل"
+      },
+      "t5v": {
+        "en": "Active",
+        "ar": "نشط"
+      },
+      "t6": {
+        "en": "Tax no. (TIN)",
+        "ar": "الرقم الضريبي"
+      },
+      "t7": {
+        "en": "ZATCA certificate no.",
+        "ar": "رقم شهادة الزكاة والضريبة"
+      }
+    },
+    "contact": {
+      "ctKicker": {
+        "en": "Contact us",
+        "ar": "تواصل معنا"
+      },
+      "ctTitle": {
+        "en": "Tell us about your project",
+        "ar": "حدّثنا عن مشروعك"
+      },
+      "ctLead": {
+        "en": "Call or message us on WhatsApp — or send the details by email and we will get back to you with a quotation.",
+        "ar": "اتصل بنا أو راسلنا على واتساب — أو أرسل التفاصيل بالبريد الإلكتروني وسنعود إليك بعرض سعر."
+      },
+      "ctCall": {
+        "en": "Call us",
+        "ar": "اتصل بنا"
+      },
+      "ctWa": {
+        "en": "WhatsApp",
+        "ar": "واتساب"
+      },
+      "addr": {
+        "en": "Industrial Zone, Jeddah, Kingdom of Saudi Arabia",
+        "ar": "المنطقة الصناعية، جدة، المملكة العربية السعودية"
+      },
+      "lName": {
+        "en": "Full name",
+        "ar": "الاسم الكامل"
+      },
+      "lPhone": {
+        "en": "Phone",
+        "ar": "رقم الجوال"
+      },
+      "lCo": {
+        "en": "Company",
+        "ar": "الشركة"
+      },
+      "lType": {
+        "en": "Project type",
+        "ar": "نوع المشروع"
+      },
+      "o1": {
+        "en": "Steel structure (warehouse / factory / hangar)",
+        "ar": "هيكل معدني (مستودع / مصنع / هنجر)"
+      },
+      "o2": {
+        "en": "Fabrication & laser cutting",
+        "ar": "تصنيع وقطع بالليزر"
+      },
+      "o3": {
+        "en": "Coating & fire protection",
+        "ar": "دهانات وحماية من الحريق"
+      },
+      "o4": {
+        "en": "Canopies, stairs & light steel",
+        "ar": "مظلات وسلالم ومشغولات خفيفة"
+      },
+      "o5": {
+        "en": "Erection & installation",
+        "ar": "تركيب وتنفيذ"
+      },
+      "o6": {
+        "en": "Other",
+        "ar": "أخرى"
+      },
+      "lMsg": {
+        "en": "Project details",
+        "ar": "تفاصيل المشروع"
+      },
+      "sendEmail": {
+        "en": "Send by email",
+        "ar": "إرسال بالبريد"
+      },
+      "sendWa": {
+        "en": "Send on WhatsApp",
+        "ar": "إرسال عبر واتساب"
+      },
+      "phMsg": {
+        "en": "Location, size, timeline, drawings available…",
+        "ar": "الموقع، المساحة، المدة الزمنية، توفر المخططات…"
+      }
+    },
+    "footer": {
+      "fb1": {
+        "en": "Company",
+        "ar": "الشركة"
+      },
+      "fb1v": {
+        "en": "Integrated metal projects & fabrication works",
+        "ar": "مشاريع معدنية متكاملة وأعمال تصنيع"
+      },
+      "fb2": {
+        "en": "Location",
+        "ar": "الموقع"
+      },
+      "fb2v": {
+        "en": "Jeddah, KSA",
+        "ar": "جدة، المملكة العربية السعودية"
+      },
+      "fb3": {
+        "en": "Unified no.",
+        "ar": "الرقم الموحد"
+      },
+      "fb4": {
+        "en": "Phone",
+        "ar": "الهاتف"
+      },
+      "rights": {
+        "en": "All rights reserved.",
+        "ar": "جميع الحقوق محفوظة."
+      }
+    },
+    "formMessages": {
+      "needName": {
+        "en": "Please enter your name.",
+        "ar": "يرجى كتابة اسمك."
+      },
+      "mailOpen": {
+        "en": "Your email app should open with the message. If it does not, email us at",
+        "ar": "سيفتح تطبيق البريد برسالتك. إن لم يفتح، راسلنا على "
+      },
+      "waOpen": {
+        "en": "WhatsApp should open with your message.",
+        "ar": "سيفتح واتساب برسالتك."
+      }
+    },
+    "imageAlt": {
+      "altHero": {
+        "en": "Fabricated steel cages loaded on a trailer inside the UFUQ STEEL workshop",
+        "ar": "حديد مصنّع محمّل على مقطورة داخل ورشة أُفُق الستيل"
+      },
+      "altPoles": {
+        "en": "Tapered steel poles wrapped and ready for dispatch",
+        "ar": "أعمدة حديدية مخروطية مغلّفة وجاهزة للشحن"
+      }
+    }
+  },
+  "products": [
+    {
+      "slug": "stairs",
+      "en": "Stairs fabrication & installation",
+      "ar": "تصنيع وتركيب السلالم",
+      "descriptionEn": "Steel staircases for buildings, plants and external escape routes — fabricated in our workshop and installed on site.",
+      "descriptionAr": "سلالم حديدية للمباني والمصانع وممرات الطوارئ الخارجية، تُصنَّع في ورشتنا وتُركَّب في الموقع.",
+      "photo": null
+    },
+    {
+      "slug": "canopies",
+      "en": "Canopies & shades",
+      "ar": "تصنيع وتركيب المظلات",
+      "descriptionEn": "Car-park shades and entrance canopies on engineered steel frames, built for the Saudi climate.",
+      "descriptionAr": "مظلات مواقف السيارات ومظلات المداخل على هياكل حديدية مصممة هندسياً لتناسب أجواء المملكة.",
+      "photo": null
+    },
+    {
+      "slug": "sandblasting",
+      "en": "Sandblasting & coating",
+      "ar": "معالجة المعادن بالترميل والطلاء",
+      "descriptionEn": "Surface preparation by sandblasting, then primer and finish coats for long-lasting corrosion protection.",
+      "descriptionAr": "تجهيز الأسطح بالترميل ثم طبقات الأساس والتشطيب لحماية طويلة الأمد من الصدأ.",
+      "photo": "assets/products/sandblasting.jpg"
+    },
+    {
+      "slug": "armored-doors",
+      "en": "Armored security doors",
+      "ar": "الأبواب المصفحة لأغراض الحماية",
+      "descriptionEn": "Reinforced steel doors for facilities, stores and equipment rooms.",
+      "descriptionAr": "أبواب حديدية مصفحة للمنشآت والمستودعات وغرف المعدات.",
+      "photo": null
+    },
+    {
+      "slug": "manhole-covers",
+      "en": "Manhole covers",
+      "ar": "أغطية غرف التفتيش",
+      "descriptionEn": "Heavy-duty steel covers for manholes and inspection chambers, made to size.",
+      "descriptionAr": "أغطية حديدية شديدة التحمل لغرف التفتيش، حسب المقاس المطلوب.",
+      "photo": null
+    },
+    {
+      "slug": "roofing",
+      "en": "Metal roofing & accessories",
+      "ar": "الأسقف المعدنية ولوازمها",
+      "descriptionEn": "Metal roof sheeting with flashings, gutters and accessories — supplied and installed.",
+      "descriptionAr": "ألواح الأسقف المعدنية مع الفلاشنج والمزاريب واللوازم، توريداً وتركيباً.",
+      "photo": null
+    },
+    {
+      "slug": "signs",
+      "en": "Signs & directional boards",
+      "ar": "العلامات واللوحات الإرشادية",
+      "descriptionEn": "Steel sign frames, directional boards and support posts.",
+      "descriptionAr": "هياكل اللوحات واللوحات الإرشادية وأعمدتها الحديدية.",
+      "photo": null
+    },
+    {
+      "slug": "aluminium",
+      "en": "Aluminium doors & windows",
+      "ar": "أبواب وشبابيك الألومنيوم",
+      "descriptionEn": "Aluminium doors and windows for commercial and residential buildings.",
+      "descriptionAr": "أبواب وشبابيك ألومنيوم للمباني التجارية والسكنية.",
+      "photo": null
+    },
+    {
+      "slug": "enclosures",
+      "en": "Metal boxes & enclosures",
+      "ar": "العلب والصناديق المعدنية",
+      "descriptionEn": "Metal boxes, cabinets and enclosures for electrical and utility equipment.",
+      "descriptionAr": "علب وخزائن وصناديق معدنية للمعدات الكهربائية والخدمية.",
+      "photo": null
+    },
+    {
+      "slug": "poles",
+      "en": "Floodlight & electric poles",
+      "ar": "أعمدة الكشافات والكهرباء",
+      "descriptionEn": "Tapered and straight steel poles for floodlights, street lighting and power lines.",
+      "descriptionAr": "أعمدة حديدية مخروطية ومستقيمة للكشافات وإنارة الطرق وخطوط الكهرباء.",
+      "photo": "assets/products/poles.jpg"
+    },
+    {
+      "slug": "handrails",
+      "en": "Handrails, fences & light steel",
+      "ar": "الدرابزين والأسوار والمشغولات الخفيفة",
+      "descriptionEn": "Handrails, balustrades, fences, gates and coated safety bollards.",
+      "descriptionAr": "الدرابزين والحواجز والأسوار والبوابات وأعمدة الحماية المطلية.",
+      "photo": "assets/products/handrails.jpg"
+    },
+    {
+      "slug": "frames",
+      "en": "Prefabricated steel frames",
+      "ar": "وحدات الهياكل الحديدية الجاهزة",
+      "descriptionEn": "Prefabricated steel frame units — fabricated, coated and ready for fast erection on site.",
+      "descriptionAr": "وحدات هياكل حديدية جاهزة، مصنّعة ومدهونة وجاهزة للتركيب السريع في الموقع.",
+      "photo": "assets/products/frames.jpg"
+    },
+    {
+      "slug": "scaffolding",
+      "en": "Scaffolding supply & erection",
+      "ar": "توريد وتركيب السقالات",
+      "descriptionEn": "Scaffolding supply and erection for construction and maintenance works.",
+      "descriptionAr": "توريد وتركيب السقالات لأعمال الإنشاء والصيانة.",
+      "photo": null
+    },
+    {
+      "slug": "garage-doors",
+      "en": "Garage doors",
+      "ar": "تصنيع وتركيب أبواب الكراجات",
+      "descriptionEn": "Steel garage doors, fabricated and installed.",
+      "descriptionAr": "أبواب كراجات حديدية، تصنيعاً وتركيباً.",
+      "photo": null
+    },
+    {
+      "slug": "retail",
+      "en": "Retail & supermarket fit-out",
+      "ar": "تجهيز المحلات والمعارض والسوبرماركت",
+      "descriptionEn": "Steel shelving, display units and fit-out works for shops, showrooms and supermarkets.",
+      "descriptionAr": "أرفف ووحدات عرض حديدية وأعمال تجهيز المحلات والمعارض والسوبرماركت.",
+      "photo": null
+    }
+  ],
+  "whyUs": [
+    {
+      "en": "Specialized engineering team",
+      "ar": "فريق هندسي متخصص"
+    },
+    {
+      "en": "On-time delivery",
+      "ar": "الالتزام بالمواعيد"
+    },
+    {
+      "en": "Competitive pricing",
+      "ar": "أسعار تنافسية"
+    },
+    {
+      "en": "High execution quality",
+      "ar": "جودة تنفيذ عالية"
+    },
+    {
+      "en": "Flexibility & adaptability",
+      "ar": "مرونة وسرعة استجابة"
+    },
+    {
+      "en": "HSE standards",
+      "ar": "معايير الصحة والسلامة والبيئة"
+    },
+    {
+      "en": "Modern equipment & technology",
+      "ar": "أحدث المعدات والتقنيات"
+    },
+    {
+      "en": "Built to European specifications",
+      "ar": "مطابقة للمواصفات الأوروبية"
+    }
+  ],
+  "tickerItems": [
+    {
+      "en": "Steel Structures",
+      "ar": "الهياكل المعدنية"
+    },
+    {
+      "en": "Fabrication",
+      "ar": "التصنيع"
+    },
+    {
+      "en": "Laser Cutting",
+      "ar": "القطع بالليزر"
+    },
+    {
+      "en": "Thermal Coating",
+      "ar": "الدهان الحراري"
+    },
+    {
+      "en": "Fire Protection",
+      "ar": "الحماية من الحريق"
+    },
+    {
+      "en": "Sand Blasting",
+      "ar": "الترميل"
+    },
+    {
+      "en": "Warehouses & Hangars",
+      "ar": "المستودعات والهناجر"
+    },
+    {
+      "en": "Steel Erection",
+      "ar": "تركيب الهياكل"
+    }
+  ],
+  "gallery": [
+    {
+      "photo": "assets/photos/workshop.jpg",
+      "captionEn": "Finished frames ready for delivery",
+      "captionAr": "إطارات جاهزة للتسليم",
+      "layout": "w2 h2 reveal"
+    },
+    {
+      "photo": "assets/photos/beams.jpg",
+      "captionEn": "Built-up beams, primed",
+      "captionAr": "جسور مجمّعة بطبقة أساس",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/plates.jpg",
+      "captionEn": "Connection plates & members",
+      "captionAr": "ألواح ربط وعناصر إنشائية",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/delivery.jpg",
+      "captionEn": "Steel panels loaded for site",
+      "captionAr": "ألواح حديدية محمّلة للموقع",
+      "layout": "w2 reveal"
+    },
+    {
+      "photo": "assets/photos/cages.jpg",
+      "captionEn": "Reinforcement cages",
+      "captionAr": "أقفاص تسليح",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/curved.jpg",
+      "captionEn": "Curved structural members",
+      "captionAr": "عناصر إنشائية منحنية",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/columns.jpg",
+      "captionEn": "Box column sections",
+      "captionAr": "قطاعات أعمدة صندوقية",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/bollards.jpg",
+      "captionEn": "Coated safety bollards",
+      "captionAr": "أعمدة حماية مطلية",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/panels.jpg",
+      "captionEn": "Packed and palletised for dispatch",
+      "captionAr": "مغلّفة على منصات للشحن",
+      "layout": "w2 reveal"
+    },
+    {
+      "photo": "assets/photos/loaded.jpg",
+      "captionEn": "Frames on transport",
+      "captionAr": "إطارات على النقل",
+      "layout": "reveal"
+    },
+    {
+      "photo": "assets/photos/sections.jpg",
+      "captionEn": "Formed steel sections",
+      "captionAr": "قطاعات حديد مشكّلة",
+      "layout": "reveal"
+    }
+  ],
+  "heroPhoto": "assets/photos/hero.jpg",
+  "aboutPhoto": "assets/photos/poles.jpg",
+  "seo": {
+    "title": {
+      "en": "UFUQ STEEL | Steel Structures & Metal Fabrication in Jeddah",
+      "ar": "أُفُق الستيل | هياكل معدنية جدة وتصنيع حديد وهناجر ومظلات"
+    },
+    "description": {
+      "en": "UFUQ STEEL designs, fabricates, coats and erects steel structures, warehouses, hangars and canopies in Jeddah, Saudi Arabia — one integrated partner from design to delivery, with expertise going back to 2004.",
+      "ar": "أُفُق الستيل: هياكل معدنية جدة، هناجر حديد، مظلات حديد وتصنيع حديد للمستودعات والمصانع والمشاريع التجارية — شريك متكامل من التصميم إلى التسليم بخبرة تمتد إلى عام 2004."
+    }
+  },
+  "stats": [
+    {
+      "value": 20,
+      "suffix": "+",
+      "en": "Years of expertise",
+      "ar": "عاماً من الخبرة"
+    },
+    {
+      "value": 15,
+      "suffix": "",
+      "en": "Product lines",
+      "ar": "مجالاً من المنتجات"
+    },
+    {
+      "value": 4,
+      "suffix": "",
+      "en": "Core services",
+      "ar": "خدمات رئيسية"
+    }
+  ],
+  "ui": {
+    "skip": {
+      "en": "Skip to content",
+      "ar": "تخطَّ إلى المحتوى"
+    },
+    "home": {
+      "en": "UFUQ STEEL — home",
+      "ar": "أُفُق الستيل — الرئيسية"
+    },
+    "langSwitch": {
+      "en": "التبديل إلى العربية",
+      "ar": "Switch to English"
+    },
+    "langLabel": {
+      "en": "عربي",
+      "ar": "English"
+    },
+    "openMenu": {
+      "en": "Open menu",
+      "ar": "فتح القائمة"
+    },
+    "closeMenu": {
+      "en": "Close menu",
+      "ar": "إغلاق القائمة"
+    },
+    "mainNav": {
+      "en": "Main navigation",
+      "ar": "القائمة الرئيسية"
+    },
+    "vision": {
+      "en": "Our vision",
+      "ar": "رؤيتنا"
+    },
+    "mission": {
+      "en": "Our mission",
+      "ar": "رسالتنا"
+    },
+    "valuesTitle": {
+      "en": "Our core values",
+      "ar": "قيمنا الأساسية"
+    },
+    "close": {
+      "en": "Close",
+      "ar": "إغلاق"
+    },
+    "prev": {
+      "en": "Previous",
+      "ar": "السابق"
+    },
+    "next": {
+      "en": "Next",
+      "ar": "التالي"
+    },
+    "openPhoto": {
+      "en": "View photo",
+      "ar": "عرض الصورة"
+    },
+    "openProduct": {
+      "en": "View details",
+      "ar": "عرض التفاصيل"
+    },
+    "photoComing": {
+      "en": "Photo coming soon",
+      "ar": "الصورة قريباً"
+    },
+    "productPrefix": {
+      "en": "Product",
+      "ar": "المنتج"
+    },
+    "verify": {
+      "en": "Verify",
+      "ar": "تحقق"
+    },
+    "opensNewTab": {
+      "en": "(opens in a new tab)",
+      "ar": "(يفتح في نافذة جديدة)"
+    },
+    "email": {
+      "en": "Email",
+      "ar": "البريد الإلكتروني"
+    },
+    "address": {
+      "en": "Address",
+      "ar": "العنوان"
+    },
+    "callUs": {
+      "en": "Call us",
+      "ar": "اتصل بنا"
+    },
+    "required": {
+      "en": "required",
+      "ar": "مطلوب"
+    },
+    "choose": {
+      "en": "Select…",
+      "ar": "اختر…"
+    },
+    "sending": {
+      "en": "Sending…",
+      "ar": "جارٍ الإرسال…"
+    },
+    "sent": {
+      "en": "Thank you — your message has been sent. We will get back to you soon.",
+      "ar": "شكراً لك — تم إرسال رسالتك وسنعود إليك قريباً."
+    },
+    "sendError": {
+      "en": "Sorry, your message could not be sent. Please call us or use WhatsApp.",
+      "ar": "عذراً، تعذّر إرسال رسالتك. يرجى الاتصال بنا أو استخدام واتساب."
+    },
+    "notConfigured": {
+      "en": "Online sending is not available yet. Please call us or use WhatsApp.",
+      "ar": "الإرسال الإلكتروني غير متاح حالياً. يرجى الاتصال بنا أو استخدام واتساب."
+    },
+    "badPhone": {
+      "en": "Please enter a valid phone number.",
+      "ar": "يرجى إدخال رقم جوال صحيح."
+    },
+    "needDetails": {
+      "en": "Please add your phone number or some project details so we can reply.",
+      "ar": "يرجى إضافة رقم الجوال أو تفاصيل المشروع لنتمكن من الرد."
+    },
+    "dismiss": {
+      "en": "Dismiss",
+      "ar": "إغلاق التنبيه"
+    },
+    "whatsappChat": {
+      "en": "Chat with us on WhatsApp",
+      "ar": "تواصل معنا عبر واتساب"
+    },
+    "backToTop": {
+      "en": "Back to top",
+      "ar": "العودة إلى الأعلى"
+    },
+    "loading": {
+      "en": "Loading",
+      "ar": "جارٍ التحميل"
+    },
+    "subject": {
+      "en": "New enquiry from the UFUQ STEEL website",
+      "ar": "استفسار جديد من موقع أُفُق الستيل"
+    },
+    "msgName": {
+      "en": "Name",
+      "ar": "الاسم"
+    },
+    "msgPhone": {
+      "en": "Phone",
+      "ar": "الجوال"
+    },
+    "msgCompany": {
+      "en": "Company",
+      "ar": "الشركة"
+    },
+    "msgType": {
+      "en": "Project type",
+      "ar": "نوع المشروع"
+    },
+    "waGreeting": {
+      "en": "Hello UFUQ STEEL, I would like a quotation.",
+      "ar": "مرحباً أُفُق الستيل، أرغب في الحصول على عرض سعر."
+    },
+    "industriesList": {
+      "en": "Industries we serve",
+      "ar": "القطاعات التي نخدمها"
+    },
+    "galleryLabel": {
+      "en": "Workshop photo gallery",
+      "ar": "معرض صور الورشة"
+    },
+    "of": {
+      "en": "of",
+      "ar": "من"
+    },
+    "notFoundTitle": {
+      "en": "Page not found",
+      "ar": "الصفحة غير موجودة"
+    },
+    "notFoundBack": {
+      "en": "Back to the home page",
+      "ar": "العودة إلى الصفحة الرئيسية"
+    }
+  }
+}
