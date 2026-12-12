@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { SITE_URL } from '@/lib/site';
+import { BASE_PATH, SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     languages: { en: `${SITE_URL}/en/`, ar: `${SITE_URL}/ar/`, 'x-default': `${SITE_URL}/en/` },
   },
   robots: { index: false, follow: true },
-  icons: { icon: '/favicon-32.png', apple: '/apple-touch-icon.png' },
+  icons: { icon: `${BASE_PATH}/favicon-32.png`, apple: `${BASE_PATH}/apple-touch-icon.png` },
 };
 
 export default function RootRedirectLayout({ children }: { children: React.ReactNode }) {
