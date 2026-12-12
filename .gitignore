@@ -12,3 +12,6 @@ lib/image-manifest.json
 .env.local
 *.tsbuildinfo
 next-env.d.ts
+
+# local archives / backups
+*.zip
