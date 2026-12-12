@@ -265,9 +265,11 @@ html[lang='ar'] {
     color: #fff;
     box-shadow: 0 8px 20px rgba(1, 37, 85, 0.18);
   }
-  .btn-primary:hover {
-    background: var(--navy-2);
-    box-shadow: 0 12px 26px rgba(1, 37, 85, 0.24);
+  @media (hover: hover) {
+    .btn-primary:hover {
+      background: var(--navy-2);
+      box-shadow: 0 12px 26px rgba(1, 37, 85, 0.24);
+    }
   }
   /* Shine sweep on hover */
   .btn-primary::before {
@@ -279,27 +281,33 @@ html[lang='ar'] {
     transform: translateX(-110%);
     pointer-events: none;
   }
-  .btn-primary:hover::before {
-    transform: translateX(110%);
-    transition: transform 0.75s var(--ease-out-3);
+  @media (hover: hover) {
+    .btn-primary:hover::before {
+      transform: translateX(110%);
+      transition: transform 0.75s var(--ease-out-3);
+    }
   }
   .btn-ghost {
     background: #fff;
     color: var(--navy);
     border-color: var(--steel-l);
   }
-  .btn-ghost:hover {
-    border-color: var(--blue);
-    color: var(--blue);
+  @media (hover: hover) {
+    .btn-ghost:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
   }
   .btn-wa {
     background: #fff;
     color: #0b6b3a;
     border-color: #b9dcc8;
   }
-  .btn-wa:hover {
-    border-color: #128c4b;
-    background: #f2faf5;
+  @media (hover: hover) {
+    .btn-wa:hover {
+      border-color: #128c4b;
+      background: #f2faf5;
+    }
   }
   .btn-sm {
     min-height: 44px;
@@ -338,6 +346,11 @@ html[lang='ar'] {
   }
   .site-header.is-scrolled::before {
     opacity: 1;
+  }
+  /* Solid bar above the open mobile menu (the menu scrolls below it) */
+  .site-header.menu-open::before {
+    opacity: 1;
+    background: #fff;
   }
   .site-header.is-scrolled {
     box-shadow: 0 6px 24px rgba(15, 27, 51, 0.08);
@@ -386,13 +399,21 @@ html[lang='ar'] {
   [dir='rtl'] .nav-link::after {
     transform-origin: right center;
   }
-  .nav-link:hover,
   .nav-link[aria-current='true'] {
     color: var(--blue);
   }
-  .nav-link:hover::after,
+  @media (hover: hover) {
+    .nav-link:hover {
+      color: var(--blue);
+    }
+  }
   .nav-link[aria-current='true']::after {
     transform: scaleX(1);
+  }
+  @media (hover: hover) {
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
   }
   .lang-btn {
     min-height: 44px;
@@ -405,9 +426,11 @@ html[lang='ar'] {
     background: #fff;
     transition: border-color 0.2s, color 0.2s;
   }
-  .lang-btn:hover {
-    border-color: var(--blue);
-    color: var(--blue);
+  @media (hover: hover) {
+    .lang-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
   }
   .lang-btn[lang='ar'] {
     font-family: var(--font-cairo), Tahoma, sans-serif;
@@ -456,10 +479,11 @@ html[lang='ar'] {
 
   .mobile-menu {
     position: fixed;
-    inset: 0;
+    /* starts below the bar, so scrolled links never slide under the logo (landscape phones) */
+    inset: var(--header-h) 0 0;
     z-index: 1; /* inside the header, below its bar (logo, language, ×) */
     background: #fff;
-    padding: calc(var(--header-h) + 24px) 24px 32px;
+    padding: 24px 24px 32px;
     display: flex;
     flex-direction: column;
     overflow-y: auto;
@@ -689,14 +713,18 @@ html[lang='ar'] {
       box-shadow 0.45s var(--ease-out-3),
       border-color 0.3s;
   }
-  .svc-card:hover {
-    box-shadow: var(--shadow-soft);
-    border-color: #c5d3ea;
+  @media (hover: hover) {
+    .svc-card:hover {
+      box-shadow: var(--shadow-soft);
+      border-color: #c5d3ea;
+    }
   }
-  .svc-card:hover .icon-tile {
-    transform: rotate(-6deg);
-    background: var(--navy);
-    color: #fff;
+  @media (hover: hover) {
+    .svc-card:hover .icon-tile {
+      transform: rotate(-6deg);
+      background: var(--navy);
+      color: #fff;
+    }
   }
   .bullet {
     width: 7px;
@@ -728,10 +756,12 @@ html[lang='ar'] {
       translate 0.3s var(--ease-out-3),
       box-shadow 0.3s var(--ease-out-3);
   }
-  .tile:hover {
-    border-color: var(--blue);
-    translate: 0 -2px;
-    box-shadow: var(--shadow-card);
+  @media (hover: hover) {
+    .tile:hover {
+      border-color: var(--blue);
+      translate: 0 -2px;
+      box-shadow: var(--shadow-card);
+    }
   }
   .tile .tile-name {
     font-weight: 600;
@@ -753,8 +783,10 @@ html[lang='ar'] {
     height: 18px;
     transition: transform 0.35s var(--ease-out-3);
   }
-  .tile:hover .tile-go svg {
-    transform: scale(1.2);
+  @media (hover: hover) {
+    .tile:hover .tile-go svg {
+      transform: scale(1.2);
+    }
   }
   .tile-num {
     position: absolute;
@@ -908,9 +940,11 @@ html[lang='ar'] {
     color: var(--navy);
     transition: border-color 0.2s, color 0.2s, background-color 0.2s;
   }
-  .icon-btn:hover {
-    border-color: var(--blue);
-    color: var(--blue);
+  @media (hover: hover) {
+    .icon-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
   }
   .icon-btn svg {
     width: 20px;
@@ -952,8 +986,10 @@ html[lang='ar'] {
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
     transition: transform 0.25s var(--ease-out-3);
   }
-  .lb-btn:hover {
-    transform: scale(1.06);
+  @media (hover: hover) {
+    .lb-btn:hover {
+      transform: scale(1.06);
+    }
   }
   .lb-btn svg {
     width: 22px;
@@ -1011,8 +1047,10 @@ html[lang='ar'] {
     object-fit: cover;
     transition: transform 0.7s var(--ease-out-3);
   }
-  .g-item button:hover img {
-    transform: scale(1.04);
+  @media (hover: hover) {
+    .g-item button:hover img {
+      transform: scale(1.04);
+    }
   }
   .g-cap {
     position: absolute;
