@@ -8,6 +8,7 @@ import type { Locale } from '@/lib/i18n';
 import { LANG_KEY, otherLocale } from '@/lib/i18n';
 import { lockScroll, motionStore, prefersReducedMotion, scrollToTarget } from '@/lib/motion-store';
 import type { ImageSet } from '@/lib/images';
+import { BASE_PATH } from '@/lib/site';
 
 type NavItem = { id: string; label: string };
 
@@ -226,7 +227,7 @@ export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, 
 
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            href={`/${other}/`}
+            href={`${BASE_PATH}/${other}/`}
             hrefLang={other}
             lang={other}
             className="lang-btn inline-flex items-center"

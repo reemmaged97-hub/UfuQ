@@ -89,6 +89,8 @@ A hidden honeypot field (`botcheck`) filters simple spam bots.
 |---|---|
 | `NEXT_PUBLIC_FORM_KEY` | Web3Forms access key (see §4) |
 | `NEXT_PUBLIC_SITE_URL` | Public URL, e.g. `https://ufuqsteel.com` — used for canonical links, hreflang, sitemap, Open Graph and JSON-LD |
+| `NEXT_PUBLIC_BASE_PATH` | Optional. Only if the site lives in a sub-folder (e.g. `/preview`); leave empty for a domain root |
+| `NEXT_PUBLIC_IMG_AVIF` | Optional. Set to `off` to serve WebP images only |
 
 These values are baked in at build time, so rebuild after changing them.
 

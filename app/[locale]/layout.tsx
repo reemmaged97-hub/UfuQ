@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import '../globals.css';
 import { dirOf, isLocale, locales, LANG_KEY } from '@/lib/i18n';
 import { getContent } from '@/lib/content';
-import { SITE_URL } from '@/lib/site';
+import { BASE_PATH, SITE_URL } from '@/lib/site';
 
 const barlow = Barlow_Condensed({
   subsets: ['latin'],
@@ -67,10 +67,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     },
     icons: {
       icon: [
-        { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
-        { url: '/favicon-192.png', sizes: '192x192', type: 'image/png' },
+        { url: `${BASE_PATH}/favicon-32.png`, sizes: '32x32', type: 'image/png' },
+        { url: `${BASE_PATH}/favicon-192.png`, sizes: '192x192', type: 'image/png' },
       ],
-      apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
+      apple: [{ url: `${BASE_PATH}/apple-touch-icon.png`, sizes: '180x180' }],
     },
     formatDetection: { telephone: false },
   };
