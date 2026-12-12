@@ -15,7 +15,7 @@ export default function Contact({ c }: { c: Content }) {
           <SectionHead kicker={k.ctKicker} title={k.ctTitle} lead={k.ctLead} id="contact-title" />
           <a
             href={c.contact.phoneHref}
-            className="mt-9 inline-block font-head text-[40px] font-extrabold leading-none text-navy hover:text-blue sm:text-[52px]"
+            className="-mb-1 mt-8 inline-block py-1 font-head text-[40px] font-extrabold leading-none text-navy hover:text-blue sm:text-[52px]"
             data-phone
           >
             <span className="ltr-nums inline-block" data-phone-split>

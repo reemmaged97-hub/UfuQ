@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { isLocale } from '@/lib/i18n';
 import { getContent } from '@/lib/content';
 import { getImage, imageUrl } from '@/lib/images';
-import { SITE_URL } from '@/lib/site';
+import { BASE_PATH, SITE_URL } from '@/lib/site';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import RefStrip from '@/components/RefStrip';
@@ -45,7 +45,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     alternateName: c.company.nameAr,
     description: c.seo.description,
     url: `${SITE_URL}/${locale}/`,
-    logo: `${SITE_URL}${imageUrl('logo/full', 800)}`,
+    logo: `${SITE_URL}${imageUrl('logo/full', 800).slice(BASE_PATH.length)}`, // SITE_URL already includes the base path
     image: `${SITE_URL}/og-image.jpg`,
     telephone: c.contact.phoneHref.replace('tel:', ''),
     email: c.contact.email,
@@ -59,7 +59,6 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     },
     areaServed: { '@type': 'Country', name: 'Saudi Arabia' },
     taxID: c.company.taxNo,
-    inLanguage: locale,
   };
 
   const products = c.products.map((p) => ({
