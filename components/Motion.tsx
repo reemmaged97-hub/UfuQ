@@ -22,6 +22,8 @@ declare global {
 }
 
 const EASE = 'power3.out';
+/** Below this viewport height the pinned gallery strip would not fit (see .gallery.is-strip in globals.css). */
+const STRIP_MIN_HEIGHT = 680;
 const ONCE = (trigger: Element, start = 'top 86%') => ({ trigger, start, once: true });
 
 function qa<T extends Element = HTMLElement>(sel: string, root: ParentNode = document): T[] {
@@ -490,8 +492,13 @@ export default function Motion() {
             { y: -70 },
             { y: 70, ease: 'none', scrollTrigger: { trigger: hseGrid.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } },
           );
-
-        // Gallery: pin the section and move the photo strip horizontally with vertical scroll.
+      });
+    },
+    () => {
+      // Gallery: pin the section and move the photo strip horizontally with vertical scroll.
+      // Needs about 680px of height (heading + a 260px-tall strip); shorter screens such as
+      // phones in landscape keep the photo grid instead of a strip that would be cut off.
+      mm.add(`(min-width: 768px) and (min-height: ${STRIP_MIN_HEIGHT}px)`, () => {
         const gal = q('[data-gallery]');
         const track = q('[data-gallery-track]');
         const vp = q('[data-gallery-viewport]');
@@ -552,7 +559,7 @@ export default function Motion() {
       });
     },
     () => {
-      mm.add('(max-width: 767.98px)', () => {
+      mm.add(`(max-width: 767.98px), (max-height: ${STRIP_MIN_HEIGHT - 0.02}px)`, () => {
         const grid = q('[data-gallery-track]');
         if (grid)
           ScrollTrigger.batch(qa('[data-g-item]', grid), {

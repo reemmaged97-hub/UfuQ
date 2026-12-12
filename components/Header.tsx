@@ -257,7 +257,8 @@ export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, 
         </div>
       </div>
 
-      <div id="mobile-menu" ref={menuRef} className="mobile-menu lg:hidden bp-grid" aria-hidden={!open}>
+      {/* data-lenis-prevent: Lenis is stopped while the menu is open and would otherwise block scrolling it (landscape phones, short windows). */}
+      <div id="mobile-menu" ref={menuRef} className="mobile-menu lg:hidden bp-grid" aria-hidden={!open} data-lenis-prevent>
         <nav aria-label={ui.mainNav}>
           <ul>
             {nav.map((n, i) => (
