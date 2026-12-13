@@ -8,22 +8,20 @@ export default function WhyUs({ c }: { c: Content }) {
   const ind = c.s.industries;
   const industries = [ind.i1, ind.i2, ind.i3, ind.i4, ind.i5];
   return (
-    <section id="industries" aria-labelledby="ind-title" className="section bg-paper">
-      <div className="wrap grid gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+    <section id="industries" aria-labelledby="ind-title" className="section">
+      <div className="wrap grid gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
         <div>
           <SectionHead kicker={ind.inKicker} title={ind.inTitle} id="ind-title" />
-          <ul className="mt-10 border-t border-edge" aria-label={c.ui.industriesList}>
+          <ul className="mt-10 border-t-2 border-navy" aria-label={c.ui.industriesList}>
             {industries.map((t, i) => {
               const Icon = industryIcons[i];
               return (
-                <li key={t} className="flex items-center gap-4 border-b border-edge py-4" data-row>
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-[8px] bg-white text-blue shadow-[0_1px_2px_rgba(15,27,51,0.06)]" aria-hidden="true" data-draw>
-                    <Icon className="h-[22px] w-[22px]" />
-                  </span>
-                  <span className="font-head text-[21px] font-semibold text-navy rtl:text-[18px]">{t}</span>
-                  <span className="ms-auto font-head text-[14px] font-semibold text-steel ltr-nums" aria-hidden="true">
+                <li key={t} className="group flex items-center gap-5 border-b border-edge py-5" data-row>
+                  <span className="font-head text-[13px] font-bold text-accent ltr-nums" aria-hidden="true">
                     {String(i + 1).padStart(2, '0')}
                   </span>
+                  <span className="font-head text-[22px] font-bold tracking-[-0.01em] text-navy rtl:text-[19px] rtl:tracking-normal">{t}</span>
+                  <Icon className="ms-auto h-6 w-6 shrink-0 text-steel-m" strokeWidth={1.6} aria-hidden="true" data-draw />
                 </li>
               );
             })}
@@ -31,11 +29,11 @@ export default function WhyUs({ c }: { c: Content }) {
         </div>
         <div>
           <SectionHead kicker={c.s.whyUs.whyKicker} title={c.s.whyUs.whyTitle} id="why-title" />
-          <ul className="mt-10 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-10 grid gap-px border border-edge bg-edge sm:grid-cols-2">
             {c.whyUs.map((t) => (
-              <li key={t} className="flex items-center gap-3.5 rounded-[10px] border border-edge bg-white px-4 py-4" data-row>
-                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-navy text-white" aria-hidden="true" data-draw>
-                  <Check className="h-[18px] w-[18px]" strokeWidth={2.5} />
+              <li key={t} className="flex items-center gap-4 bg-white px-5 py-5" data-row>
+                <span className="grid h-8 w-8 shrink-0 place-items-center bg-tint text-accent" aria-hidden="true" data-draw>
+                  <Check className="h-[18px] w-[18px]" strokeWidth={2.6} />
                 </span>
                 <span className="font-semibold leading-snug text-ink">{t}</span>
               </li>

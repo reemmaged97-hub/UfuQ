@@ -38,7 +38,7 @@ export default function Company({ c }: { c: Content }) {
     { label: r.v2, href: c.company.verify.zatca },
   ];
   return (
-    <section id="company" data-anchor aria-labelledby="company-title" className="section">
+    <section id="company" data-anchor aria-labelledby="company-title" className="section bg-paper">
       <div className="wrap grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div>
           <SectionHead kicker={r.coKicker} title={r.coTitle} lead={r.coLead} id="company-title" />
@@ -56,16 +56,16 @@ export default function Company({ c }: { c: Content }) {
             ))}
           </ul>
         </div>
-        <div className="card overflow-hidden">
+        <div className="overflow-hidden border-t-2 border-navy bg-white">
           <table className="w-full border-collapse text-start" data-table>
             <caption className="sr-only">{r.coTitle}</caption>
             <tbody>
               {rows.map((row, i) => (
-                <tr key={i} className="border-b border-edge last:border-b-0 odd:bg-paper/60" data-row-fade>
-                  <th scope="row" className="w-[42%] px-5 py-4 text-start align-top text-[14px] font-semibold text-steel md:px-7">
+                <tr key={i} className="border-b border-edge" data-row-fade>
+                  <th scope="row" className="w-[42%] px-5 py-[18px] text-start align-top text-[14px] font-medium text-steel md:px-7">
                     {row.k}
                   </th>
-                  <td className="px-5 py-4 align-top font-semibold text-ink md:px-7">{row.v}</td>
+                  <td className="px-5 py-[18px] align-top font-semibold text-navy md:px-7">{row.v}</td>
                 </tr>
               ))}
             </tbody>

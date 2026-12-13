@@ -87,6 +87,8 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           phoneDisplay={c.contact.phoneDisplay}
           logo={getImage('logo/web')}
           logoAlt={c.company.name}
+          email={c.contact.email}
+          address={c.s.contact.addr}
           ui={{
             langLabel: c.ui.langLabel,
             langSwitch: c.ui.langSwitch,

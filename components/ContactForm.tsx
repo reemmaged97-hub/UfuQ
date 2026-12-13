@@ -92,7 +92,8 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
   const validate = (d: ReturnType<typeof read>) => {
     const e: { name?: string; phone?: string } = {};
     if (!d.name) e.name = t.needName;
-    if (d.phone && badPhone(d.phone)) e.phone = t.badPhone;
+    // Phone is required: an empty or malformed number gets the same "valid phone number" message.
+    if (!d.phone || badPhone(d.phone)) e.phone = t.badPhone;
     setErrors(e);
     const first = e.name ? 'name' : e.phone ? 'phone' : null;
     if (first) (formRef.current!.elements.namedItem(first) as HTMLElement).focus();
@@ -102,7 +103,7 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
   const compose = (d: ReturnType<typeof read>) =>
     [
       `${t.msgName}: ${d.name}`,
-      d.phone && `${t.msgPhone}: ${d.phone}`,
+      `${t.msgPhone}: ${d.phone}`,
       d.company && `${t.msgCompany}: ${d.company}`,
       d.type && `${t.msgType}: ${d.type}`,
       d.message && `\n${d.message}`,
@@ -162,7 +163,7 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
   const onFieldInput = (name: 'name' | 'phone') => {
     if (!errors[name]) return;
     const d = read();
-    const ok = name === 'name' ? !!d.name : !d.phone || !badPhone(d.phone);
+    const ok = name === 'name' ? !!d.name : !!d.phone && !badPhone(d.phone);
     if (ok) setErrors((e) => ({ ...e, [name]: undefined }));
   };
 
@@ -191,9 +192,12 @@ export default function ContactForm({ t, whatsapp, siteName }: { t: Labels; what
             )}
           </div>
           <div className="field" data-field>
-            <label htmlFor={`${uid}-phone`}>{t.lPhone}</label>
+            <label htmlFor={`${uid}-phone`}>
+              {t.lPhone} <span aria-hidden="true" className="text-[#b42318]">*</span>
+              <span className="sr-only"> ({t.required})</span>
+            </label>
             <div className="control">
-              <input id={`${uid}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" dir="ltr" className="rtl:text-right"
+              <input id={`${uid}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" dir="ltr" className="rtl:text-right" required
                 aria-invalid={errors.phone ? true : undefined}
                 aria-describedby={errors.phone ? `${uid}-phone-err` : undefined}
                 onInput={() => onFieldInput('phone')}

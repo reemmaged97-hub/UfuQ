@@ -1,39 +1,27 @@
+import { Mail, MapPin, Phone } from 'lucide-react';
 import type { Content } from '@/lib/content';
 import { imageUrl } from '@/lib/images';
 import Year from './Year';
 
-/** Footer styled as an engineering-drawing title block. */
+/** Navy footer: logo and company line, section links, contact, registration. */
 export default function Footer({ c, nav }: { c: Content; nav: { id: string; label: string }[] }) {
   const f = c.s.footer;
   return (
-    <footer className="bg-steelbg py-12 lg:py-16">
-      <div className="wrap">
-        <div className="title-block grid-cols-1 md:grid-cols-[1.1fr_1fr_1fr] lg:grid-cols-[1.2fr_1.3fr_1fr_1fr_1fr]">
-          <div className="flex items-center justify-center border-b p-6 md:row-span-2 md:border-e lg:row-span-1 lg:border-b-0">
-            <img src={imageUrl('logo/web', 320)} alt={c.company.wordmark} width={170} height={90} loading="lazy" className="h-auto w-[170px]" />
-          </div>
-          <div className="border-b p-5 lg:border-b-0 lg:border-e">
-            <span className="tb-label">{f.fb1}</span>
-            <p className="font-head text-[20px] font-bold leading-tight text-navy">{c.company.name}</p>
-            <p className="mt-1 text-[14px] leading-snug text-muted">{f.fb1v}</p>
-          </div>
-          <div className="border-b p-5 md:border-s lg:border-s-0 lg:border-b-0 lg:border-e">
-            <span className="tb-label">{f.fb2}</span>
-            <p className="font-semibold text-ink">{f.fb2v}</p>
-          </div>
-          <div className="border-b p-5 md:border-b-0 lg:border-e">
-            <span className="tb-label">{f.fb3}</span>
-            <p className="font-semibold text-ink ltr-nums">{c.company.unifiedNo}</p>
-          </div>
-          <div className="p-5 md:border-s lg:border-s-0">
-            <span className="tb-label">{f.fb4}</span>
-            <a href={c.contact.phoneHref} className="font-semibold text-navy underline-offset-4 hover:underline">
-              <span className="ltr-nums">{c.contact.phoneDisplay}</span>
-            </a>
-          </div>
+    <footer className="site-footer">
+      <div className="wrap grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1.1fr_0.9fr] lg:gap-10 lg:py-20">
+        <div>
+          <span className="logo-plate">
+            <img src={imageUrl('logo/web', 320)} alt={c.company.wordmark} width={150} height={79} loading="lazy" className="h-auto w-[150px]" />
+          </span>
+          <p className="mt-6 max-w-[340px] text-[15px] leading-relaxed">
+            <strong className="block font-head text-[18px] font-bold text-white">{c.company.name}</strong>
+            {f.fb1v}
+          </p>
         </div>
-        <div className="mt-8 flex flex-col gap-5 border-t border-steel-l/70 pt-6 md:flex-row md:items-center md:justify-between">
-          <ul className="flex flex-wrap gap-x-6 gap-y-1">
+
+        <div>
+          <p className="footer-head">{c.ui.mainNav}</p>
+          <ul className="mt-3 grid">
             {nav.map((n) => (
               <li key={n.id}>
                 <a href={`#${n.id}`} className="footer-link">
@@ -42,11 +30,48 @@ export default function Footer({ c, nav }: { c: Content; nav: { id: string; labe
               </li>
             ))}
           </ul>
-          <a href={`mailto:${c.contact.email}`} className="footer-link font-semibold !text-blue">
-            {c.contact.email}
-          </a>
         </div>
-        <p className="mt-4 text-[14px] text-muted">
+
+        <div>
+          <p className="footer-head">{c.s.nav.nContact}</p>
+          <ul className="mt-3 grid text-[15px]">
+            <li>
+              <a href={c.contact.phoneHref} className="footer-link gap-3 !text-white">
+                <Phone className="h-4 w-4 text-accent-l" aria-hidden="true" />
+                <span className="ltr-nums">{c.contact.phoneDisplay}</span>
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${c.contact.email}`} className="footer-link gap-3">
+                <Mail className="h-4 w-4 text-accent-l" aria-hidden="true" />
+                <span>{c.contact.email}</span>
+              </a>
+            </li>
+            <li className="mt-2 flex gap-3">
+              <MapPin className="mt-1 h-4 w-4 shrink-0 text-accent-l" aria-hidden="true" />
+              <span>{c.s.contact.addr}</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p className="footer-head">{c.s.nav.nCompany}</p>
+          <dl className="mt-5 grid gap-4 text-[15px]">
+            <div>
+              <dt className="text-[13px]">{f.fb3}</dt>
+              <dd className="font-semibold text-white">
+                <span className="ltr-nums">{c.company.unifiedNo}</span>
+              </dd>
+            </div>
+            <div>
+              <dt className="text-[13px]">{f.fb2}</dt>
+              <dd className="font-semibold text-white">{f.fb2v}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+      <div className="border-t border-white/10">
+        <p className="wrap py-6 text-[14px]">
           © <Year /> {c.company.name}. {f.rights}
         </p>
       </div>

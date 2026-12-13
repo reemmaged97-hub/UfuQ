@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Barlow_Condensed, Inter, Cairo } from 'next/font/google';
+import { Archivo, IBM_Plex_Sans, IBM_Plex_Sans_Arabic } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import '../globals.css';
 import { dirOf, isLocale, locales, LANG_KEY } from '@/lib/i18n';
@@ -7,17 +7,22 @@ import { getContent } from '@/lib/content';
 import { BASE_PATH, SITE_URL } from '@/lib/site';
 import { InlineScript } from '@/components/InlineScript';
 
-const barlow = Barlow_Condensed({
+const archivo = Archivo({
   subsets: ['latin'],
   weight: ['600', '700', '800'],
-  variable: '--font-barlow',
+  variable: '--font-archivo',
   display: 'swap',
 });
-const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-inter', display: 'swap' });
-const cairo = Cairo({
+const plex = IBM_Plex_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-plex',
+  display: 'swap',
+});
+const plexArabic = IBM_Plex_Sans_Arabic({
   subsets: ['arabic', 'latin'],
-  weight: ['400', '600', '800'],
-  variable: '--font-cairo',
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-plex-ar',
   display: 'swap',
 });
 
@@ -27,7 +32,7 @@ export function generateStaticParams() {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#ffffff',
+  themeColor: '#0b1a30',
   width: 'device-width',
   initialScale: 1,
 };
@@ -108,7 +113,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={dirOf(locale)}
-      className={`${barlow.variable} ${inter.variable} ${cairo.variable}`}
+      className={`${archivo.variable} ${plex.variable} ${plexArabic.variable}`}
       suppressHydrationWarning
     >
       <head>

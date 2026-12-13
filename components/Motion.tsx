@@ -162,7 +162,7 @@ export default function Motion() {
     const hero = q('[data-hero]');
     /** Seconds since the CSS entrance started. */
     const elapsed = () => {
-      const anim = q('[data-hero-logo]')?.getAnimations?.()[0];
+      const anim = q('[data-hero-tagline]')?.getAnimations?.()[0];
       const now = document.timeline?.currentTime;
       if (anim && typeof anim.startTime === 'number' && typeof now === 'number') return (now - anim.startTime) / 1000;
       return performance.now() / 1000;
@@ -482,7 +482,9 @@ export default function Motion() {
       mm.add('(min-width: 768px)', () => {
         if (hero) {
           const st = { trigger: hero, start: 'top top', end: 'bottom top', scrub: true, invalidateOnRefresh: true };
-          gsap.to('[data-hero-visual]', { y: () => hero.offsetHeight * 0.15, ease: 'none', scrollTrigger: st });
+          // The photo layer is 10% taller than its frame at both ends, so an 8% drift never shows a gap.
+          const photo = q('[data-hero-photo]', hero);
+          if (photo) gsap.to(photo, { y: () => (photo.parentElement?.offsetHeight ?? 0) * 0.08, ease: 'none', scrollTrigger: st });
           gsap.to('[data-hero-grid]', { y: () => hero.offsetHeight * 0.5, ease: 'none', scrollTrigger: { ...st } });
         }
         const hseGrid = q('[data-hse-grid]');
@@ -571,34 +573,9 @@ export default function Motion() {
       });
     },
     () => {
-      // Pointer-only flourishes: 3D tilt on service cards, magnetic primary buttons.
+      // Pointer-only flourish: magnetic primary buttons.
       mm.add('(min-width: 768px) and (hover: hover) and (pointer: fine)', () => {
         const offs: Array<() => void> = [];
-        qa('[data-svc-card]').forEach((card) => {
-          gsap.set(card, { transformPerspective: 900 });
-          const rx = gsap.quickTo(card, 'rotationX', { duration: 0.5, ease: EASE });
-          const ry = gsap.quickTo(card, 'rotationY', { duration: 0.5, ease: EASE });
-          const ty = gsap.quickTo(card, 'y', { duration: 0.5, ease: EASE });
-          const move = (e: PointerEvent) => {
-            const r = card.getBoundingClientRect();
-            const px = (e.clientX - r.left) / r.width - 0.5;
-            const py = (e.clientY - r.top) / r.height - 0.5;
-            ry(px * 8); // max ±4°
-            rx(-py * 8);
-            ty(-6);
-          };
-          const leave = () => {
-            rx(0);
-            ry(0);
-            ty(0);
-          };
-          card.addEventListener('pointermove', move);
-          card.addEventListener('pointerleave', leave);
-          offs.push(() => {
-            card.removeEventListener('pointermove', move);
-            card.removeEventListener('pointerleave', leave);
-          });
-        });
         qa('[data-magnetic]').forEach((btn) => {
           const mx = gsap.quickTo(btn, 'x', { duration: 0.4, ease: EASE });
           const my = gsap.quickTo(btn, 'y', { duration: 0.4, ease: EASE });
