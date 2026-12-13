@@ -3,7 +3,7 @@ import { imageUrl } from '@/lib/images';
 import Year from './Year';
 
 /** Footer styled as an engineering-drawing title block. */
-export default function Footer({ c }: { c: Content }) {
+export default function Footer({ c, nav }: { c: Content; nav: { id: string; label: string }[] }) {
   const f = c.s.footer;
   return (
     <footer className="bg-steelbg py-12 lg:py-16">
@@ -32,13 +32,22 @@ export default function Footer({ c }: { c: Content }) {
             </a>
           </div>
         </div>
-        <p className="mt-6 flex flex-wrap items-center justify-between gap-3 text-[14px] text-muted">
-          <span>
-            © <Year /> {c.company.name}. {f.rights}
-          </span>
-          <a href={`mailto:${c.contact.email}`} className="-my-3 py-3 font-semibold text-blue hover:underline">
+        <div className="mt-8 flex flex-col gap-5 border-t border-steel-l/70 pt-6 md:flex-row md:items-center md:justify-between">
+          <ul className="flex flex-wrap gap-x-6 gap-y-1">
+            {nav.map((n) => (
+              <li key={n.id}>
+                <a href={`#${n.id}`} className="footer-link">
+                  {n.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href={`mailto:${c.contact.email}`} className="footer-link font-semibold !text-blue">
             {c.contact.email}
           </a>
+        </div>
+        <p className="mt-4 text-[14px] text-muted">
+          © <Year /> {c.company.name}. {f.rights}
         </p>
       </div>
     </footer>
