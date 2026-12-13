@@ -84,19 +84,32 @@ export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, 
     };
   }, []);
 
-  // Highlight the nav link of the section in view.
+  // Highlight the nav link of the section in view (none while the hero is in view).
   useEffect(() => {
-    const ids = nav.map((n) => n.id);
+    const ids = ['top', ...nav.map((n) => n.id)];
     const els = ids.map((id) => document.getElementById(id)).filter(Boolean) as HTMLElement[];
     const io = new IntersectionObserver(
       (entries) => {
-        for (const e of entries) if (e.isIntersecting) setActive(e.target.id);
+        for (const e of entries) if (e.isIntersecting) setActive(e.target.id === 'top' ? '' : e.target.id);
       },
       { rootMargin: '-45% 0px -50% 0px' },
     );
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, [nav]);
+
+  // The hero shows the large logo; keep the header logo out of the way until it scrolls off,
+  // so the page never shows the logo twice at the top.
+  useEffect(() => {
+    const header = headerRef.current;
+    const heroLogo = document.querySelector('[data-hero-logo]');
+    if (!header || !heroLogo) return;
+    const io = new IntersectionObserver(([e]) => header.classList.toggle('logo-in-hero', e.isIntersecting), {
+      rootMargin: `-${parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76}px 0px 0px 0px`,
+    });
+    io.observe(heroLogo);
+    return () => io.disconnect();
+  }, []);
 
   // Mobile menu open / close animation.
   const animateMenu = useCallback((toOpen: boolean, after?: () => void) => {

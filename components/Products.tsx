@@ -2,10 +2,54 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
-import { ChevronLeft, ChevronRight, ImageIcon, X } from 'lucide-react';
+import {
+  ArrowRight,
+  Blinds,
+  Box,
+  ChevronLeft,
+  ChevronRight,
+  CircleDot,
+  Columns2,
+  Construction,
+  DoorClosedLocked,
+  Fence,
+  House,
+  Signpost,
+  SprayCan,
+  StairsArrowUpRight,
+  Store,
+  Tent,
+  UtilityPole,
+  X,
+  type LucideIcon,
+} from 'lucide-react';
 import { IBeamIcon } from './icons';
 import type { ImageSet } from '@/lib/images';
 import { lockScroll, prefersReducedMotion, scrollToTarget } from '@/lib/motion-store';
+
+/** Icon per product slug (content/content.json → products); unknown slugs fall back to the I-beam. */
+const PRODUCT_ICONS: Record<string, LucideIcon | typeof IBeamIcon> = {
+  stairs: StairsArrowUpRight,
+  canopies: Tent,
+  sandblasting: SprayCan,
+  'armored-doors': DoorClosedLocked,
+  'manhole-covers': CircleDot,
+  roofing: House,
+  signs: Signpost,
+  aluminium: Columns2,
+  enclosures: Box,
+  poles: UtilityPole,
+  handrails: Fence,
+  frames: IBeamIcon,
+  scaffolding: Construction,
+  'garage-doors': Blinds,
+  retail: Store,
+};
+
+function TileIcon({ slug }: { slug: string }) {
+  const Icon = PRODUCT_ICONS[slug] ?? IBeamIcon;
+  return <Icon strokeWidth={1.75} />;
+}
 
 export type ProductView = { slug: string; name: string; description: string; img: ImageSet | null };
 
@@ -154,16 +198,16 @@ export default function Products({ products, head, ui }: Props) {
                 aria-haspopup="dialog"
                 onClick={() => open(i)}
               >
-                <span className="grid h-10 w-10 place-items-center rounded-[8px] bg-sky text-navy" aria-hidden="true">
-                  <IBeamIcon className="h-[22px] w-[22px]" />
+                <span className="tile-icon" aria-hidden="true">
+                  <TileIcon slug={prod.slug} />
                 </span>
                 <span className="tile-num ltr-nums" aria-hidden="true">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <span className="tile-name">{prod.name}</span>
                 <span className="tile-go">
-                  <ImageIcon aria-hidden="true" />
                   {ui.openProduct}
+                  <ArrowRight aria-hidden="true" className="flip-rtl" />
                 </span>
               </button>
             </li>

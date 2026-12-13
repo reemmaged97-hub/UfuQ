@@ -370,6 +370,34 @@ html[lang='ar'] {
   [dir='rtl'] .header-logo img {
     transform-origin: right center;
   }
+  .footer-link {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    color: var(--steel-d);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    text-underline-offset: 4px;
+    transition: color 0.2s;
+  }
+  @media (hover: hover) {
+    .footer-link:hover {
+      color: var(--navy);
+      text-decoration: underline;
+    }
+  }
+  .header-logo {
+    transition:
+      opacity 0.35s var(--ease-out-3),
+      visibility 0.35s;
+  }
+  /* Hidden while the hero's large logo is on screen (see Header.tsx); always shown with the menu open. */
+  .site-header.logo-in-hero:not(.menu-open) .header-logo {
+    opacity: 0;
+    visibility: hidden;
+  }
   .site-header.is-scrolled .header-logo img {
     transform: scale(0.8125); /* 64 -> 52 px */
   }
@@ -763,6 +791,22 @@ html[lang='ar'] {
       box-shadow: var(--shadow-card);
     }
   }
+  .tile-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--sky);
+    color: var(--navy);
+    transition:
+      background-color 0.25s var(--ease-out-3),
+      color 0.25s var(--ease-out-3);
+  }
+  .tile-icon svg {
+    width: 22px;
+    height: 22px;
+  }
   .tile .tile-name {
     font-weight: 600;
     font-size: 15px;
@@ -779,13 +823,20 @@ html[lang='ar'] {
     font-weight: 600;
   }
   .tile .tile-go svg {
-    width: 18px;
-    height: 18px;
-    transition: transform 0.35s var(--ease-out-3);
+    width: 16px;
+    height: 16px;
+    transition: translate 0.3s var(--ease-out-3);
   }
   @media (hover: hover) {
+    .tile:hover .tile-icon {
+      background: var(--navy);
+      color: #fff;
+    }
     .tile:hover .tile-go svg {
-      transform: scale(1.2);
+      translate: 3px 0;
+    }
+    [dir='rtl'] .tile:hover .tile-go svg {
+      translate: -3px 0;
     }
   }
   .tile-num {
@@ -1706,6 +1757,7 @@ html.js-motion [data-hero-cap] {
     display: none;
   }
   .tile:hover,
+  .tile:hover .tile-go svg,
   .svc-card:hover .icon-tile {
     translate: none;
     transform: none;

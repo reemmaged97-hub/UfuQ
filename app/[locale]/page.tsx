@@ -136,7 +136,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             <Company c={c} />
             <Contact c={c} />
           </main>
-            <Footer c={c} />
+            <Footer c={c} nav={nav} />
         </div>
       </div>
       <FloatingActions whatsapp={c.contact.whatsapp} label={c.ui.whatsappChat} topLabel={c.ui.backToTop} />
