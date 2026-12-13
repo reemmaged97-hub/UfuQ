@@ -11,25 +11,23 @@ export default function Services({ c }: { c: Content }) {
     { title: s.c4, items: [s.c4a, s.c4b, s.c4c, s.c4d], Icon: Construction },
   ];
   return (
-    <section id="services" data-anchor aria-labelledby="services-title" className="section">
-      <div className="wrap">
-        <SectionHead kicker={s.svcKicker} title={s.svcTitle} lead={s.svcLead} id="services-title" />
-        <ul className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4 [perspective:1000px]" data-services>
+    <section id="services" data-anchor aria-labelledby="services-title" className="section on-dark relative overflow-hidden">
+      <div aria-hidden="true" className="bp-grid-white pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_bottom,#000,transparent_70%)]" />
+      <div className="wrap relative">
+        <SectionHead kicker={s.svcKicker} title={s.svcTitle} lead={s.svcLead} id="services-title" split />
+        <ul className="svc-grid mt-16" data-services>
           {cards.map(({ title, items, Icon }, i) => (
-            <li key={title} className="card svc-card relative p-7" data-svc-card>
+            <li key={title} className="svc-card" data-svc-card>
               <div className="flex items-start justify-between">
-                <span className="icon-tile" aria-hidden="true" data-draw>
-                  <Icon />
-                </span>
-                <span className="font-head text-[15px] font-semibold tracking-[0.06em] text-steel ltr-nums" aria-hidden="true">
+                <Icon className="h-9 w-9 text-white" strokeWidth={1.5} aria-hidden="true" data-draw />
+                <span className="svc-num ltr-nums" aria-hidden="true">
                   {String(i + 1).padStart(2, '0')}
                 </span>
               </div>
-              <h3 className="h3 mt-6">{title}</h3>
-              <span className="mt-4 block h-[2px] w-10 rounded bg-[image:var(--brushed)]" aria-hidden="true" />
-              <ul className="mt-5 grid gap-2.5">
+              <h3 className="h3 mt-10 !text-white">{title}</h3>
+              <ul className="mt-6 grid gap-3">
                 {items.map((it) => (
-                  <li key={it} className="flex gap-3 text-[15.5px] text-ink">
+                  <li key={it} className="flex gap-3 text-[15.5px] text-ondark">
                     <span className="bullet" aria-hidden="true" />
                     <span>{it}</span>
                   </li>

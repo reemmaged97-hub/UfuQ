@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import gsap from 'gsap';
-import { Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import type { Locale } from '@/lib/i18n';
 import { LANG_KEY, otherLocale } from '@/lib/i18n';
 import { lockScroll, motionStore, prefersReducedMotion, scrollToTarget } from '@/lib/motion-store';
@@ -20,6 +20,8 @@ type Props = {
   phoneDisplay: string;
   logo: ImageSet;
   logoAlt: string;
+  email: string;
+  address: string;
   ui: { langLabel: string; langSwitch: string; openMenu: string; closeMenu: string; mainNav: string; home: string };
 };
 
@@ -35,7 +37,7 @@ function currentAnchor() {
   return { id: best.id, offset: best.getBoundingClientRect().top, y: window.scrollY };
 }
 
-export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, logo, logoAlt, ui }: Props) {
+export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, logo, logoAlt, email, address, ui }: Props) {
   const router = useRouter();
   const headerRef = useRef<HTMLElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -84,32 +86,23 @@ export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, 
     };
   }, []);
 
-  // Highlight the nav link of the section in view (none while the hero is in view).
+  // Highlight the nav link of the section under the middle of the screen. Sections that have no
+  // nav link (hero, references, industries, HSE...) clear it. The observer only says *when* to
+  // re-check: after a fast jump it can report several sections at once, so the answer is
+  // re-measured instead of trusting the order of its entries.
   useEffect(() => {
-    const ids = ['top', ...nav.map((n) => n.id)];
-    const els = ids.map((id) => document.getElementById(id)).filter(Boolean) as HTMLElement[];
-    const io = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) if (e.isIntersecting) setActive(e.target.id === 'top' ? '' : e.target.id);
-      },
-      { rootMargin: '-45% 0px -50% 0px' },
-    );
+    const navIds = new Set(nav.map((n) => n.id));
+    const els = Array.from(document.querySelectorAll<HTMLElement>('main section[id]'));
+    const pick = () => {
+      const line = window.innerHeight * 0.45;
+      let id = '';
+      for (const el of els) if (el.getBoundingClientRect().top <= line) id = el.id;
+      setActive(navIds.has(id) ? id : '');
+    };
+    const io = new IntersectionObserver(pick, { rootMargin: '-45% 0px -50% 0px' });
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, [nav]);
-
-  // The hero shows the large logo; keep the header logo out of the way until it scrolls off,
-  // so the page never shows the logo twice at the top.
-  useEffect(() => {
-    const header = headerRef.current;
-    const heroLogo = document.querySelector('[data-hero-logo]');
-    if (!header || !heroLogo) return;
-    const io = new IntersectionObserver(([e]) => header.classList.toggle('logo-in-hero', e.isIntersecting), {
-      rootMargin: `-${parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 76}px 0px 0px 0px`,
-    });
-    io.observe(heroLogo);
-    return () => io.disconnect();
-  }, []);
 
   // Mobile menu open / close animation.
   const animateMenu = useCallback((toOpen: boolean, after?: () => void) => {
@@ -213,15 +206,34 @@ export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, 
 
   return (
     <header ref={headerRef} className={`site-header${open ? ' menu-open' : ''}`}>
-      <div className="wrap relative z-[2] flex h-full items-center justify-between gap-4">
+      <div className="topbar hidden lg:block">
+        <div className="wrap flex h-full items-center justify-between gap-6">
+          <p className="flex items-center gap-2">
+            <MapPin aria-hidden="true" />
+            <span>{address}</span>
+          </p>
+          <div className="flex items-center gap-6">
+            <a href={`mailto:${email}`} className="flex min-h-[44px] items-center gap-2">
+              <Mail aria-hidden="true" />
+              <span>{email}</span>
+            </a>
+            <a href={phoneHref} className="flex min-h-[44px] items-center gap-2">
+              <Phone aria-hidden="true" />
+              <span className="ltr-nums">{phoneDisplay}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div className="mainbar">
+      <div className="wrap relative flex h-full items-center justify-between gap-4">
         <a href="#top" className="header-logo flex shrink-0 items-center" aria-label={ui.home} data-anchor-link>
           <img
             src={logo.src}
             srcSet={logo.webp}
-            sizes="121px"
+            sizes="98px"
             alt={logoAlt}
-            width={121}
-            height={64}
+            width={98}
+            height={52}
             fetchPriority="high"
           />
         </a>
@@ -269,16 +281,17 @@ export default function Header({ locale, nav, callNow, phoneHref, phoneDisplay, 
           </button>
         </div>
       </div>
+      </div>
 
       {/* data-lenis-prevent: Lenis is stopped while the menu is open and would otherwise block scrolling it (landscape phones, short windows). */}
-      <div id="mobile-menu" ref={menuRef} className="mobile-menu lg:hidden bp-grid" aria-hidden={!open} data-lenis-prevent>
+      <div id="mobile-menu" ref={menuRef} className="mobile-menu lg:hidden" aria-hidden={!open} data-lenis-prevent>
         <nav aria-label={ui.mainNav}>
           <ul>
             {nav.map((n, i) => (
               <li key={n.id} data-m-item>
                 <a href={linkHref(n.id)} className="m-link" onClick={(e) => onMenuLink(e, n.id)} tabIndex={open ? 0 : -1}>
                   <span>{n.label}</span>
-                  <span className="text-[14px] font-semibold text-steel ltr-nums" aria-hidden="true">
+                  <span className="text-[14px] font-semibold text-accent-l ltr-nums" aria-hidden="true">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                 </a>

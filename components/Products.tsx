@@ -68,14 +68,14 @@ type Props = {
   };
 };
 
-/** Placeholder for products without a photo yet: brushed steel + I-beam + name. */
+/** Placeholder for products without a photo yet: navy blueprint panel + I-beam + name. */
 function Placeholder({ name, note }: { name: string; note: string }) {
   return (
     <div className="ph-steel" role="img" aria-label={`${name} — ${note}`}>
       <div className="ph-inner">
         <IBeamIcon className="ph-icon" />
         <span className="ph-name">{name}</span>
-        <span className="rounded bg-white/85 px-2 py-0.5 text-[12.5px] font-semibold text-navy">{note}</span>
+        <span className="border border-white/25 px-2.5 py-1 text-[12.5px] font-semibold uppercase tracking-[0.08em] text-ondark rtl:normal-case rtl:tracking-normal">{note}</span>
       </div>
     </div>
   );
@@ -255,7 +255,7 @@ export default function Products({ products, head, ui }: Props) {
               <h3 id="pd-title" className="h3 !text-[28px] rtl:!text-[24px]">
                 {p.name}
               </h3>
-              <span className="mt-4 block h-[2px] w-10 rounded bg-[image:var(--brushed)]" aria-hidden="true" />
+              <span className="mt-4 block h-[3px] w-10 bg-accent" aria-hidden="true" />
               <p id="pd-desc" className="mt-4 text-muted">
                 {p.description}
               </p>

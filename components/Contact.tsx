@@ -8,53 +8,56 @@ export default function Contact({ c }: { c: Content }) {
   const k = c.s.contact;
   const fm = c.s.formMessages;
   return (
-    <section id="contact" data-anchor aria-labelledby="contact-title" className="section relative overflow-hidden bg-paper">
-      <div aria-hidden="true" className="bp-grid pointer-events-none absolute inset-0 opacity-70 [mask-image:linear-gradient(to_bottom,#000,transparent_70%)]" />
-      <div className="wrap relative grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
-        <div>
+    <section id="contact" data-anchor aria-labelledby="contact-title" className="section">
+      <div className="wrap">
+        <div className="grid overflow-hidden rounded-[var(--radius-card-lg)] shadow-[var(--shadow-soft)] lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="on-dark relative overflow-hidden p-7 sm:p-10 lg:p-14">
+          <div aria-hidden="true" className="bp-grid-white pointer-events-none absolute inset-0" />
+          <div className="relative">
           <SectionHead kicker={k.ctKicker} title={k.ctTitle} lead={k.ctLead} id="contact-title" />
           <a
             href={c.contact.phoneHref}
-            className="-mb-1 mt-8 inline-block py-1 font-head text-[40px] font-extrabold leading-none text-navy hover:text-blue sm:text-[52px]"
+            className="-mb-2.5 mt-8 inline-block whitespace-nowrap py-2.5 font-head text-[clamp(24px,7.2vw,48px)] font-extrabold leading-none tracking-[-0.02em] text-white hover:text-accent-l"
             data-phone
           >
             <span className="ltr-nums inline-block" data-phone-split>
               {c.contact.phoneDisplay}
             </span>
           </a>
-          <div className="mt-7 flex flex-wrap gap-3" data-stagger>
+          <div className="mt-8 flex flex-wrap gap-3" data-stagger>
             <a href={c.contact.phoneHref} className="btn btn-primary" data-magnetic>
               <Phone aria-hidden="true" />
               {k.ctCall}
             </a>
-            <a href={c.contact.whatsapp} className="btn btn-wa" target="_blank" rel="noopener noreferrer">
+            <a href={c.contact.whatsapp} className="btn btn-light" target="_blank" rel="noopener noreferrer">
               <WhatsAppIcon />
               {k.ctWa}
               <span className="sr-only">{c.ui.opensNewTab}</span>
             </a>
           </div>
-          <dl className="mt-10 grid gap-5 border-t border-edge pt-8" data-stagger>
+          <dl className="mt-10 grid gap-5 border-t border-white/12 pt-8" data-stagger>
             <div className="flex gap-4">
-              <dt className="grid h-11 w-11 shrink-0 place-items-center rounded-[8px] bg-white text-blue shadow-[0_1px_2px_rgba(15,27,51,0.06)]">
+              <dt className="grid h-11 w-11 shrink-0 place-items-center bg-white/[0.08] text-accent-l">
                 <Mail className="h-5 w-5" aria-hidden="true" />
                 <span className="sr-only">{c.ui.email}</span>
               </dt>
               <dd className="self-center">
-                <a href={`mailto:${c.contact.email}`} className="font-semibold text-navy underline-offset-4 hover:text-blue hover:underline">
+                <a href={`mailto:${c.contact.email}`} className="font-semibold text-white underline-offset-4 hover:underline">
                   {c.contact.email}
                 </a>
               </dd>
             </div>
             <div className="flex gap-4">
-              <dt className="grid h-11 w-11 shrink-0 place-items-center rounded-[8px] bg-white text-blue shadow-[0_1px_2px_rgba(15,27,51,0.06)]">
+              <dt className="grid h-11 w-11 shrink-0 place-items-center bg-white/[0.08] text-accent-l">
                 <MapPin className="h-5 w-5" aria-hidden="true" />
                 <span className="sr-only">{c.ui.address}</span>
               </dt>
-              <dd className="self-center font-semibold text-ink">{k.addr}</dd>
+              <dd className="self-center font-semibold text-white">{k.addr}</dd>
             </div>
           </dl>
+          </div>
         </div>
-        <div className="card p-6 sm:p-8 lg:p-10" data-form-card>
+        <div className="bg-white p-6 sm:p-10 lg:p-14" data-form-card>
           <ContactForm
             whatsapp={c.contact.whatsapp}
             siteName={c.company.nameEn}
@@ -86,6 +89,7 @@ export default function Contact({ c }: { c: Content }) {
               waGreeting: c.ui.waGreeting,
             }}
           />
+        </div>
         </div>
       </div>
     </section>

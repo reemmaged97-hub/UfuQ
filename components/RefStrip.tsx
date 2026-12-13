@@ -1,21 +1,25 @@
-import { BadgeCheck, Handshake } from 'lucide-react';
+import { Check } from 'lucide-react';
 import type { Content } from '@/lib/content';
 
+/** Trust band right under the hero: the TMG reference and three short proof points. */
 export default function RefStrip({ c }: { c: Content }) {
   const r = c.s.references;
   return (
-    <section id="references" aria-labelledby="ref-title" className="border-y border-edge bg-sky">
-      <div className="wrap flex flex-col gap-6 py-8 lg:flex-row lg:items-center lg:justify-between lg:py-9">
-        <h2 id="ref-title" className="flex items-start gap-4 font-head text-[22px] font-bold leading-tight text-navy md:text-[26px] rtl:text-[20px] rtl:md:text-[22px]" data-fade>
-          <span className="icon-tile !h-12 !w-12 shrink-0 !bg-white" aria-hidden="true">
-            <Handshake />
-          </span>
-          <span className="pt-2.5 lg:max-w-[560px]">{r.refTitle}</span>
+    <section id="references" aria-labelledby="ref-title" className="border-b border-edge bg-white">
+      <div className="wrap grid gap-6 py-9 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12 lg:py-10">
+        <h2
+          id="ref-title"
+          className="max-w-[620px] font-head text-[21px] font-bold leading-snug tracking-[-0.01em] text-navy md:text-[24px] rtl:text-[19px] rtl:tracking-normal rtl:md:text-[21px]"
+          data-fade
+        >
+          {r.refTitle}
         </h2>
-        <ul className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-x-8" data-stagger>
+        <ul className="grid gap-3 sm:flex sm:flex-wrap sm:gap-x-8" data-stagger>
           {[r.ref1, r.ref2, r.ref3].map((t) => (
-            <li key={t} className="flex items-center gap-2.5 text-[15px] font-semibold text-steel-d">
-              <BadgeCheck className="h-5 w-5 shrink-0 text-blue" aria-hidden="true" />
+            <li key={t} className="flex items-center gap-3 text-[15px] font-semibold text-steel-d">
+              <span className="grid h-6 w-6 shrink-0 place-items-center bg-accent text-white" aria-hidden="true">
+                <Check className="h-4 w-4" strokeWidth={3} />
+              </span>
               {t}
             </li>
           ))}
